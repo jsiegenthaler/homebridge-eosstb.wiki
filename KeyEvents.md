@@ -1,4 +1,4 @@
-A collection of known key event commands that control the set-top box. You can use these to change the remote key mappings if you wish. 
+A collection of known key event commands that control the set-top box via mqtt. You can use these to change the remote key mappings of the eosstb plugin if you wish. 
 
 Note that the standard Apple TV Remote is limited and does not provide buttons for all possible commands.
 
