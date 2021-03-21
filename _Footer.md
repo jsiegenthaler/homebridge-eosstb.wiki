@@ -1,1 +1,1 @@
-[Home](Home) | [FAQ](FAQ) | [KeyEvents](KeyEvents) | [Reference](Reference)
+[Home](Home) | [FAQ](FAQ) | [KeyEvents](KeyEvents) | [Shortcuts](Shortcuts)
