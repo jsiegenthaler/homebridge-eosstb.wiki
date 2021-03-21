@@ -1,6 +1,6 @@
 The set-top box state can be read and controlled in the iOS Shortcuts app as follows:
 
-## Reading the Current State of the Set-Top Box
+## Get: Reading the Current State of the Set-Top Box
 
 <img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/ShortcutsActions.png" alt="ShortcutsActions" height="300" align="right">
 
@@ -15,7 +15,7 @@ Search for **Get the state of HomeName** then select **Get SetTopBoxName Charact
 * **Sleep Discovery Mode**: Always 1 (ALWAYS_DISCOVERABLE). See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 * **Target Media State**: The set-top box target media state, follows current media state. See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
-## Controlling the Set-Top Box
+## Set: Controlling the Set-Top Box
 
 <img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/Shortcuts.png" alt="Shortcuts" height="300" align="right">
 
