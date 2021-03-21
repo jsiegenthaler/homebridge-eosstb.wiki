@@ -1,1 +1,1 @@
-[Home](Home) | [FAQ](FAQ) | [KeyEvents](KeyEvents) | [Shortcuts](Shortcuts)
+[Home](Home) | [FAQ](FAQ) | [KeyEvents](KeyEvents) | [Siri](Siri) | [Shortcuts](Shortcuts)
