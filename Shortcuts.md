@@ -2,7 +2,7 @@ The set-top box state can be read and controlled in the iOS Shortcuts app as fol
 
 ## Get: Reading the Current State of the Set-Top Box
 
-<img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/ShortcutsActions.png" alt="ShortcutsActions" height="300" align="right">
+<img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/ShortcutsActions.png" alt="ShortcutsActions" height="400" align="right">
 
 In the Shortcuts app, search for **Get the state of HomeName** then select **Get SetTopBoxName Characteristic**, where Characteristic is one of the following supported characteristics:
 * **Active**: Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
@@ -17,7 +17,7 @@ In the Shortcuts app, search for **Get the state of HomeName** then select **Get
 
 ## Set: Controlling the Set-Top Box
 
-<img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/Shortcuts.png" alt="Shortcuts" height="300" align="right">
+<img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/Shortcuts.png" alt="Shortcuts" height="400" align="right">
 
 ### Controlling via the Accessory
 In the Shortcuts app, search for **Control HomeName** then select **Set SetTopBoxName**
