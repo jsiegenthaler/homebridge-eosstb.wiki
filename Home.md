@@ -8,5 +8,8 @@ Frequently asked questions. And their answers, of course.
 # [KeyEvents](KeyEvents)
 This section of the Wiki provides a reference for all known set-top box mqtt key events
 
+# [Siri](Siri)
+This section of the Wiki provides a reference on how to use Siri with your set-top box
+
 # [Shortcuts](Shortcuts)
-This section of the Wiki provides a reference for using your set-top box with the Apple Shortcut app
+This section of the Wiki provides a reference on how to use the Apple Shortcuts app with your set-top box
