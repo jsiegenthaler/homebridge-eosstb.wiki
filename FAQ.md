@@ -1,5 +1,3 @@
-# FAQ
-
 <details><summary>
 What countries and TV providers does this plugin support?
 </summary><br>
