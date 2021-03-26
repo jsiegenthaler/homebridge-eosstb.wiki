@@ -11,7 +11,7 @@ In the Shortcuts app, search for **Get the state of HomeName** then select **Get
 * **Configured Name**: The set-top box name. See https://developers.homebridge.io/#/characteristic/ConfiguredName
 * **Current Media State**: The set-top box current media state, either 0 (PLAY), 1 (PAUSE), 2 (STOP) or 4 (LOADING). See. https://developers.homebridge.io/#/characteristic/CurrentMediaState
 * **Name**: The set-top box name as at last restart of Homebridge. See https://developers.homebridge.io/#/characteristic/Name
-* **Picture Mode**: The set-top box picture mode, Always 1 (STANDARD) . sEE https://developers.homebridge.io/#/characteristic/PictureMode
+* **Picture Mode**: The set-top box picture mode, Always 1 (STANDARD). See https://developers.homebridge.io/#/characteristic/PictureMode
 * **Power Mode Selection**: Operation not supported (this characteristic does not support reading of its state)
 * **Remote Key**: Operation not supported (this characteristic does not support reading of its state)
 * **Sleep Discovery Mode**: Always 1 (ALWAYS_DISCOVERABLE). See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
