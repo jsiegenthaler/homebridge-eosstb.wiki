@@ -39,12 +39,6 @@ Why can I not enter short or long channel names?
 > The Horizon TV platform requires that a set-top box name be between 3 and 14 characters long. The eosstb plugin will expand the name if shorter than 3 characters, and truncate the name if longer than 3 characters.
 </details>
 
-<details><summary>
-Why can I not use this plugin on the Virgin Media DCX960 TiVo box?
-</summary><br>
-
-> The TiVo software on the DCX960 box uses a completely different network control mechanism, which is not compatible with this plugin. If you have a DCX960 running TiVo software, you can update it to the TV 360 software by contacting Virgin Media.
-</details>
 
 
 <details><summary>
