@@ -17,7 +17,7 @@
 > The ARRIS DCX960. The DCX960 has been seen in two variants: a slim variant, without an internal hard drive, and a "fat" or taller variant, which contains a 1TB hard drive. Both work. You can view the internals of a DCX960 here: https://www.youtube.com/watch?v=6isteKO4zxI&t=586s
 </details>
 
-<details><summary>Why can I not use this plugin on the Virgin TV V6 box? It is also a DCX960-</summary><br>
+<details><summary>Why can I not use this plugin on the Virgin TV V6 box? It is also a DCX960.</summary><br>
 
 > The TiVo software on the Virgin TV V6 box (which is also a DCX960) uses a completely different network control mechanism, which is not compatible with this plugin. If you have a DCX960 running TiVo software, you can update it to the TV 360 software by contacting Virgin Media, see their [TV 360 upgrade page](https://www.virginmedia.com/shop/customer/virgin-tv-360-upgrade)
 </details>
