@@ -21,6 +21,15 @@ What set-top boxes does this plugin support?
 > The ARRIS DCX960. The DCX960 has been seen in two variants: a slim variant, without an internal hard drive, and a "fat" or taller variant, which contains a 1TB hard drive. Both work. You can view the internals of a DCX960 here: https://www.youtube.com/watch?v=6isteKO4zxI&t=586s
 </details>
 
+
+<details><summary>
+Why can I not use this plugin on the Virgin Media DCX960 TiVo box?
+</summary><br>
+
+> The TiVo software on the DCX960 box uses a completely different network control mechanism, which is not compatible with this plugin. If you have a DCX960 running TiVo software, you can update it to the TV 360 software by contacting Virgin Media.
+</details>
+
+
 <details><summary>
 Why can I not enter short or long channel names?
 </summary><br>
