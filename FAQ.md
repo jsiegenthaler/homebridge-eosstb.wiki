@@ -25,22 +25,25 @@ What set-top boxes does this plugin support?
 Why can I not enter short or long channel names?
 </summary><br>
 
+<details><summary>
+What set-top boxes does this plugin support?
+</summary><br>
+
+> The ARRIS DCX960. The DCX960 has been seen in two variants: a slim variant, without an internal hard drive, and a "fat" or taller variant, which contains a 1TB hard drive. Both work. You can view the internals of a DCX960 here: https://www.youtube.com/watch?v=6isteKO4zxI&t=586s
+</details>
+
+<details><summary>
+Why can I not enter short or long channel names?
+</summary><br>
+
 > The Horizon TV platform requires that a set-top box name be between 3 and 14 characters long. The eosstb plugin will expand the name if shorter than 3 characters, and truncate the name if longer than 3 characters.
 </details>
 
 <details><summary>
-Why can I not enter some characters like +, !, / in channel names?
+Why can I not use this plugin on the Virgin Media DCX960 TiVo box?
 </summary><br>
 
-> Apple HomeKit has character restrictions for accessory and input names:
->
-> Apple state that names must:
-> * Use only alphanumeric, space, and apostrophe characters.
-> * Start and end with an alphabetic or numeric character.
-> * Not include emojis.
->
-> Testing has showed that some non-alphanumeric characters will be displayed, even when Apple says they are not supported.
-> However, you cannot enter these characters in the home app.
+> The TiVo software on the DCX960 box uses a completely different network control mechanism, which is not compatible with this plugin. If you have a DCX960 running TiVo software, you can update it to the TV 360 software by contacting Virgin Media.
 </details>
 
 
