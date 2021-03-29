@@ -50,3 +50,11 @@ How many favorite channels can I display on my iOS device?
 
 > Between 3 and 95. The Horizon TV platform requires that you have a minimum of 3 channels in a favorite channel list. Apple HomeKit limits the maximum amount of services per accessory to 100, of which only 95 can be made available as channels in the eosstb plugin (as the other services are used for control of the accessory).
 </details>
+
+<details><summary>
+How do I display the Apple TV Remote on my iOS device?
+</summary><br>
+
+> To access the Apple TV Remote, open your Control Center by swiping down from the top (newer iPhones and iPads) or up from the bottom of the screen (older iPhones). If you do not see the remote-control icon, you will need to activate it in **Settings** > **Control Centre** and ensure that the Apple TV Remote is in the list of **INCLUDED CONTROLS**. Make sure you select the correct device from the drop-down list at the top of the Apple TV Remote:
+</details>
+
