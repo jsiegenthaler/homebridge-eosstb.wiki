@@ -13,7 +13,7 @@ Note that the standard Apple TV Remote is limited and does not provide buttons f
 
 * **ContextMenu**: Displays a context menu on the current TV program. Same as the **[...]** (Options) button on the set-top box remote
 
-* **ArrowUp** **ArrowDown** **ArrowLeft** **ArrowRight** : the navigation arrow buttons on the set-top box remote
+* **ArrowUp**, **ArrowDown**, **ArrowLeft**, **ArrowRight**: the navigation arrow buttons on the set-top box remote
 
 * **Enter**: the **[OK]** button on the set-top box remote
 
