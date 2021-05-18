@@ -1,3 +1,4 @@
+## Known Buttons
 A collection of known key event commands that control the set-top box via mqtt. You can use these to change the remote key mappings of the eosstb plugin if you wish. 
 
 Note that the standard Apple TV Remote is limited and does not provide buttons for all possible commands.
@@ -24,8 +25,6 @@ Note that the standard Apple TV Remote is limited and does not provide buttons f
 
 * **ChannelDown**: Move down the channel list by one channel, same as the **[\\/]** (Channel Down) button on the set-top box remote
 
-* **MediaRecord**: Starts recording the currently playing program. Same as the **[o]** (Record) button on the set-top box remote
-
 * **MediaPause**: Toggles between Pause and Play of the currently playing program. Same as the **[>||]** (Play/Pause) button on the set-top box remote
 
 * **MediaPlayPause**: Toggles between Pause and Play of the currently playing program. Same as the **[>||]** (Play/Pause) button on the set-top box remote
@@ -34,6 +33,14 @@ Note that the standard Apple TV Remote is limited and does not provide buttons f
 
 * **MediaFastForward**: Fast-forwards the currently playing program. Same as the **[>>]** (FastForward) button on the set-top box remote
 
+* **MediaRecord**: Starts recording the currently playing program. Same as the **[o]** (Record) button on the set-top box remote
+
 * **MediaStop**: Stops the currently playing program
 
 * **Red**, **Green**, **Yellow**, **Blue**: The four coloured buttons found on GB and IE remote controls, to access special TV functions
+
+## Unknown Buttons
+if you know of the KeyEvents for these buttons, please let me know:
+* Profiles - the profile selectin button on the side of the remote
+* VoiceControl - the button to activate voice control
+* Number keypad - the 0...9 number buttons
