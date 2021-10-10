@@ -3,7 +3,7 @@
 > The eosstb plugin supports the following countries:
 >
 > * BE Belgium: Telenet. The Belgium’s call the DCX960 a Telenet TV-Box.
-> * CH Switzerland: UPC Switzerland. The DCX960 is called the UPC TV Box. Also known as the EOSSTB.
+> * CH Switzerland: Sunrise UPC Switzerland. The DCX960 is called the Sunrise UPC TV Box. Also known as the EOSSTB.
 > * GB Great Britain: Virgin Media. The DCX960 is called the Virgin TV 360 box, introduced to in August 2020. (this plugin is not for the older Virgin Media TiVo boxes)
 > * IE Ireland: Virgin Media. The DCX960 is called the Virgin TV 360 box,
 > * NL Netherlands: Ziggo. Here the DCX960 is called the Mediabox Next.
@@ -36,3 +36,7 @@
 > To access the Apple TV Remote, open your Control Center by swiping down from the top (newer iPhones and iPads) or up from the bottom of the screen (older iPhones). If you do not see the remote-control icon, you will need to activate it in **Settings** > **Control Centre** and ensure that the Apple TV Remote is in the list of **INCLUDED CONTROLS**. Make sure you select the correct device from the drop-down list at the top of the Apple TV Remote:
 </details>
 
+<details><summary>Why do I get the error "Failed to create session - try again later: 500 Internal Server Error"?</summary><br>
+
+> The EOSSTB plugin uses the same connection as the web app. This error appears if the web app or the iOS app are running. Close the web app and the iOS app and try again.
+</details>
