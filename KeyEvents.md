@@ -1,4 +1,4 @@
-## Known Buttons
+## Known Keys
 A collection of known key event commands that control the set-top box via mqtt. You can use these to change the remote key mappings of the eosstb plugin if you wish. 
 
 Note that the standard Apple TV Remote is limited and does not provide buttons for all possible commands. You can map different commands for single or double tap of the remote buttons.
@@ -39,8 +39,8 @@ Note that the standard Apple TV Remote is limited and does not provide buttons f
 
 * **Red**, **Green**, **Yellow**, **Blue**: The four coloured buttons found on GB and IE remote controls, to access special TV functions
 
-## Unknown Buttons
-if you know of the KeyEvents for these buttons, please let me know:
+## Unknown Keys
+if you know of the KeyEvents for these keys, please let me know:
 * Profiles - the profile selection button on the side of the remote
-* VoiceControl - the button to activate voice control
+* VoiceControl - the remote control button to activate voice control
 * Number keypad - the 0...9 number buttons
