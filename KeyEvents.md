@@ -1,7 +1,7 @@
 ## Known Buttons
 A collection of known key event commands that control the set-top box via mqtt. You can use these to change the remote key mappings of the eosstb plugin if you wish. 
 
-Note that the standard Apple TV Remote is limited and does not provide buttons for all possible commands.
+Note that the standard Apple TV Remote is limited and does not provide buttons for all possible commands. You can map different commands for single or double tap of the remote buttons.
 
 * **MediaTopMenu**: Displays the top menu page (home page) on the TV. Same as the **[Home]** button on the set-top box remote
 
