@@ -41,6 +41,6 @@ Note that the standard Apple TV Remote is limited and does not provide buttons f
 
 ## Unknown Buttons
 if you know of the KeyEvents for these buttons, please let me know:
-* Profiles - the profile selectin button on the side of the remote
+* Profiles - the profile selection button on the side of the remote
 * VoiceControl - the button to activate voice control
 * Number keypad - the 0...9 number buttons
