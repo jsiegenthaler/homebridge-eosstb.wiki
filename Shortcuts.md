@@ -5,11 +5,11 @@ The set-top box state can be read and controlled in the iOS Shortcuts app as fol
 <img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/ShortcutsActions.png" alt="ShortcutsActions" height="400" align="right">
 
 In the Shortcuts app, search for **Get the state of HomeName** then select **Get SetTopBoxName Characteristic**, where Characteristic is one of the following supported characteristics:
-* **Active**: Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
+* **Active**: The set-top box current power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
 
-* **Active Identifier**: The selected channel, 0 is the first in the list, 1 the next, and so on. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
+* **Active Identifier**: The set-top box current selected channel, 0 is the first in the list, 1 the next, and so on. Input 999 is used when the input is unknown. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
 
-* **Closed Captions**: The closed captions state, one of 0 (DISABLED) or 1 (ENABLED). See https://developers.homebridge.io/#/characteristic/ClosedCaptions
+* **Closed Captions**: The set-top box current closed captions state, one of 0 (DISABLED) or 1 (ENABLED). See https://developers.homebridge.io/#/characteristic/ClosedCaptions
 
 * **Configured Name**: The set-top box name. See https://developers.homebridge.io/#/characteristic/ConfiguredName
 
@@ -17,7 +17,7 @@ In the Shortcuts app, search for **Get the state of HomeName** then select **Get
 
 * **Name**: The set-top box name as at last restart of Homebridge. See https://developers.homebridge.io/#/characteristic/Name
 
-* **Picture Mode**: The set-top box picture mode, Always 1 (STANDARD). See https://developers.homebridge.io/#/characteristic/PictureMode
+* **Picture Mode**: The set-top box picture mode, always 1 (STANDARD) unless [customPictureMode](https://github.com/jsiegenthaler/homebridge-eosstb#extra-functions) is active. In customPictureMode: one of  0 (IDLE), 1 (ONGOING_NDVR), 2 (ONGOING_LOCALDVR). See https://developers.homebridge.io/#/characteristic/PictureMode for standard values.
 
 * **Power Mode Selection**: Operation not supported (this characteristic does not support reading of its state). See https://developers.homebridge.io/#/characteristic/PowerModeSelection
 
@@ -25,9 +25,9 @@ In the Shortcuts app, search for **Get the state of HomeName** then select **Get
 
 * **Remote Key**: Operation not supported (this characteristic does not support reading of its state). See https://developers.homebridge.io/#/characteristic/RemoteKey
 
-* **Sleep Discovery Mode**: Always 1 (ALWAYS_DISCOVERABLE). See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
+* **Sleep Discovery Mode**: The set-top box sleep discovery mode, indicates whether the box can be found when sleeping (powered off). One of 0 (NOT_DISCOVERABLE) or 1 (ALWAYS_DISCOVERABLE). Set by default to 1. See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
-* **Target Media State**: The set-top box target media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). See https://developers.homebridge.io/#/characteristic/TargetMediaState
+* **Target Media State**: The set-top box target media state, one of 0 (PLAY), 1 (PAUSE) or 2 (STOP). See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
 ## Set: Controlling the Set-Top Box
 
@@ -35,12 +35,14 @@ In the Shortcuts app, search for **Get the state of HomeName** then select **Get
 
 ### Controlling via the Accessory
 In the Shortcuts app, search for **Control HomeName** then select **Set SetTopBoxName**
-You can only control the items accessible through the Home app tile. Unfortunately, this is an Apple limitation. Hopefully Apple will improve Shortcut’s control in the future. Press and hold to adjust the accessory. Possible controlable items are:
+You can only control the items accessible through the Home app tile. Unfortunately, this is an Apple limitation. Hopefully Apple will improve Shortcut’s control in the future. Press and hold to adjust the accessory. Possible controllable items are:
 
 * **Active**: Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
+
 * **Active Identifier**: The selected channel, 0 is the first in the list, 1 the next, and so on. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
+
 
 ### Controlling via the iOS Remote-Control
 In the Shortcuts app, search for **Apple TV Remote** then select **Show Remote Control**. 
 
-Running the action **Show remote control for Shortcut Input** (when Shortcut Input is empty) will open the remote control with the last used device selected. Instead of Shortcut input, you can also pass an empty variable.
+Running the action **Show remote control for (Apple TV)** will open the iOS remote control. Apple TV is shown to indicate you should select an Apple TV, but you do not have to. Leave the Apple TV input empty, or pass an empty Magic Variable to open the remote control with the last used device selected.
