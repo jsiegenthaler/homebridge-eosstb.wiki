@@ -15,13 +15,15 @@ In the Shortcuts app, search for **Get the state of HomeName** then select **Get
 
 * **Current Media State**: The set-top box current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). See. https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
+* **In Use**: **[IN WORK OCTOBER 2021]** The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on, or when it is turned off and is still recording to the local hard drive. Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. Customer characteristic, not normally part of a Television accessory. See https://developers.homebridge.io/#/characteristic/InUse
+
 * **Name**: The set-top box name as at last restart of Homebridge. See https://developers.homebridge.io/#/characteristic/Name
 
 * **Picture Mode**: The set-top box picture mode, always 1 (STANDARD) unless [customPictureMode](https://github.com/jsiegenthaler/homebridge-eosstb#extra-functions) is active. In customPictureMode: one of  0 (IDLE), 1 (ONGOING_NDVR), 2 (ONGOING_LOCALDVR). See https://developers.homebridge.io/#/characteristic/PictureMode for standard values.
 
 * **Power Mode Selection**: Operation not supported (this characteristic does not support reading of its state). See https://developers.homebridge.io/#/characteristic/PowerModeSelection
 
-* **Program Mode**: **[IN WORK OCTOBER 2021]**. The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, 1 when some recording is scheduled, See https://developers.homebridge.io/#/characteristic/ProgramMode
+* **Program Mode**: **[IN WORK OCTOBER 2021]**. The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, 1 when some recording is scheduled. See https://developers.homebridge.io/#/characteristic/ProgramMode
 
 * **Remote Key**: Operation not supported (this characteristic does not support reading of its state). See https://developers.homebridge.io/#/characteristic/RemoteKey
 
