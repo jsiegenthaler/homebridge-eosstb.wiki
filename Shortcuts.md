@@ -4,7 +4,7 @@ The set-top box state can be read and controlled in the iOS Shortcuts app and in
 
 <img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/ShortcutsActions.png" alt="ShortcutsActions" height="400" align="right">
 
-In the Shortcuts or the Home app, search for **Get the state of HomeName** then select **Get SetTopBoxName Characteristic**, where Characteristic is one of the following supported characteristics:
+In the Shortcuts app or the Home app, search for **Get the state of HomeName** then select **Get SetTopBoxName Characteristic**, where Characteristic is one of the following supported characteristics:
 * **Active**: The set-top box current power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
 
 * **Active Identifier**: The set-top box current selected channel, 0 is the first in the list, 1 the next, and so on. Input 999 is used when the input is unknown. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
@@ -36,7 +36,7 @@ In the Shortcuts or the Home app, search for **Get the state of HomeName** then 
 <img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/Shortcuts.png" alt="Shortcuts" height="400" align="right">
 
 ### Controlling via the Accessory
-In the Shortcuts app, search for **Control HomeName** then select **Set SetTopBoxName**
+In the Shortcuts app or the Home app, search for **Control HomeName** then select **Set SetTopBoxName**
 You can only control the items accessible through the Home app tile. Unfortunately, this is an Apple limitation. Hopefully Apple will improve Shortcut’s control in the future. Press and hold to adjust the accessory. Possible controllable items are:
 
 * **Active**: Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
