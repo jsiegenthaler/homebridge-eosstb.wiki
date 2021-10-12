@@ -23,7 +23,7 @@ In the Shortcuts app or the Home app, search for **Get the state of HomeName** t
 
 * **Power Mode Selection**: Operation not supported (this characteristic does not support reading of its state). See https://developers.homebridge.io/#/characteristic/PowerModeSelection
 
-* **Program Mode**: **[IN WORK OCTOBER 2021]**. The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, 1 when some recording is scheduled. See https://developers.homebridge.io/#/characteristic/ProgramMode
+* **Program Mode**: **[IN WORK OCTOBER 2021]**. The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, otherwise 1 when some recording is scheduled (within xx hours in the future?). See https://developers.homebridge.io/#/characteristic/ProgramMode
 
 * **Remote Key**: Operation not supported (this characteristic does not support reading of its state). See https://developers.homebridge.io/#/characteristic/RemoteKey
 
