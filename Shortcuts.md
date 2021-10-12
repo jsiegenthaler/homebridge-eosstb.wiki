@@ -1,4 +1,4 @@
-The set-top box state can be read and controlled in the iOS Shortcuts app as follows:
+The set-top box state can be read and controlled in the iOS Shortcuts app and in the Home app. It can be controlled by an individual shortcut, or by an automation, as follows:
 
 ## Get: Reading the Current State of the Set-Top Box
 
