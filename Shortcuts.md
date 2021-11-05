@@ -29,6 +29,8 @@ In the Shortcuts app or the Home app, search for **Get the state of HomeName** t
 
 * **Sleep Discovery Mode**: The set-top box sleep discovery mode, indicates whether the box can be found when sleeping (powered off). One of 0 (NOT_DISCOVERABLE) or 1 (ALWAYS_DISCOVERABLE). Set by default to 1. See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
+* **Status Fault**: **[IN WORK OCTOBER-NOVEMBER 2021]** The set-top box general fault status. No Fault when box is connected to the mqtt service, or General Fault if the mqtt service has become disconnected for any reason. One of 0 (NO_FAULT) or 1 (GENERAL_FAULT). Set by default to 0. Note that shortcuts displays No NO_FAULT, and Yes for GENERAL_FAULT. for See https://developers.homebridge.io/#/characteristic/StatusFault
+
 * **Target Media State**: The set-top box target media state, one of 0 (PLAY), 1 (PAUSE) or 2 (STOP). See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
 ## Set: Controlling the Set-Top Box
