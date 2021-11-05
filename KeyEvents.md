@@ -40,7 +40,7 @@ Note that the standard Apple TV Remote is limited and does not provide buttons f
 * **Red**, **Green**, **Yellow**, **Blue**: The four coloured buttons found on GB and IE remote controls, to access special TV functions
 
 ## Unknown Keys
-if you know of the KeyEvents for these keys, please let me know:
+If you know of the KeyEvents for these keys, please let me know:
 * Profiles - the profile selection button on the side of the remote
 * VoiceControl - the remote control button to activate voice control
 * Number keypad - the 0...9 number buttons
