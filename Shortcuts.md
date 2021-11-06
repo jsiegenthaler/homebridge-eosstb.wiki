@@ -15,7 +15,7 @@ In the Shortcuts app or the Home app, search for **Get the state of HomeName** t
 
 * **Current Media State**: The set-top box current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). See. https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
-* **In Use**: **[COMING NOVEMBER 2021]** The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on, or when it is turned off and is still recording to the local hard drive. Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. Custom characteristic, not normally part of a Television accessory. See https://developers.homebridge.io/#/characteristic/InUse
+* **In Use**: **[COMING NOVEMBER 2021]** The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on, or when it is turned off and is still recording to the local hard drive. Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. See https://developers.homebridge.io/#/characteristic/InUse
 
 * **Name**: The set-top box name as at last restart of Homebridge. See https://developers.homebridge.io/#/characteristic/Name
 
@@ -29,7 +29,7 @@ In the Shortcuts app or the Home app, search for **Get the state of HomeName** t
 
 * **Sleep Discovery Mode**: The set-top box sleep discovery mode, indicates whether the box can be found when sleeping (powered off). One of 0 (NOT_DISCOVERABLE) or 1 (ALWAYS_DISCOVERABLE). Set by default to 1. See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
-* **Status Fault**: **[COMING NOVEMBER 2021]** The set-top box general fault status. NO_FAULT when box is connected to the mqtt service, or GENERAL_FAULT if the mqtt service has become disconnected for any reason. Useful to help track mqtt disconnects via automations. One of 0 (NO_FAULT) or 1 (GENERAL_FAULT). Note that shortcuts displays No for NO_FAULT (instead of 0), and Yes for GENERAL_FAULT (instead of 1). See https://developers.homebridge.io/#/characteristic/StatusFault
+* **Status Fault**: **[COMING NOVEMBER 2021]** The set-top box general fault status. NO_FAULT when box is connected to the mqtt service, or GENERAL_FAULT if the backend servers are not reachable or the mqtt service has become disconnected for any reason. Useful to help track mqtt disconnects via automations. One of 0 (NO_FAULT) or 1 (GENERAL_FAULT). Note that shortcuts displays No for NO_FAULT (instead of 0), and Yes for GENERAL_FAULT (instead of 1). See https://developers.homebridge.io/#/characteristic/StatusFault
 
 * **Target Media State**: The set-top box target media state, one of 0 (PLAY), 1 (PAUSE) or 2 (STOP). See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
