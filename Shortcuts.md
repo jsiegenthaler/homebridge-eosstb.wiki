@@ -29,7 +29,7 @@ In the Shortcuts app or the Home app, search for **Get the state of HomeName** t
 
 * **Program Mode**: **[COMING DECEMBER 2021]**. The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, otherwise 1 when some recording is scheduled (at any time in the future). Useful to indicate if a recording is planned. See https://developers.homebridge.io/#/characteristic/ProgramMode
 
-* **Remote Key**: Remote control keys sent by the Apple TV Remote. Cannot be Read, Shortcuts displays "Operation not supported" (this characteristic does not support reading of its state). See https://developers.homebridge.io/#/characteristic/RemoteKey
+* **Remote Key**: Remote control keys sent by the Apple TV Remote. Cannot be Read, Shortcuts displays `Operation not supported` (this characteristic does not support reading of its state). See https://developers.homebridge.io/#/characteristic/RemoteKey
 
 * **Sleep Discovery Mode**: The set-top box sleep discovery mode, indicates whether the box can be found when sleeping (powered off). One of 0 (NOT_DISCOVERABLE) or 1 (ALWAYS_DISCOVERABLE). Set by default to 1. See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
