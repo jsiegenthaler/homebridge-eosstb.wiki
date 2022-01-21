@@ -15,7 +15,7 @@ In the Shortcuts app or the Home app, search for **Get the state of HomeName** t
 
 * **Current Media State**: The set-top box current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). LOADING is set when current program is playing at negative speeds (rewind) or positive speeds (fast-forward). See. https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
-* **Input Device Type**: **[COMING DECEMBER 2021]** The set-top box current input device type, to indicate if playing live TV or a recording. One of 1 (TV) for linear TV and the review buffer, and 4 (PLAYBACK) for replay TV or local or network recordings. Other values are not used. See https://developers.homebridge.io/#/characteristic/InUse
+* **Input Device Type**: **[COMING SOON]** The set-top box current input device type, to indicate if playing live TV or a recording. One of 1 (TV) for linear TV and the review buffer, and 4 (PLAYBACK) for replay TV or local or network recordings. Other values are not used. See https://developers.homebridge.io/#/characteristic/InUse
 
 * **Input Source Type**: **[COMING SOON]** The set-top box current source type, one of 0 (OTHER) for replay TV, 3 (TUNER) for linear TV, and 10 (APPLICATION) for apps such as Netflix, YouTube. Other values are not used. See https://developers.homebridge.io/#/characteristic/InUse
 
@@ -27,7 +27,7 @@ In the Shortcuts app or the Home app, search for **Get the state of HomeName** t
 
 * **Power Mode Selection**: Menu command sent by the accessory. Cannot be Read, Shortcuts displays `Operation not supported` (this characteristic does not support reading of its state). See https://developers.homebridge.io/#/characteristic/PowerModeSelection
 
-* **Program Mode**: **[COMING DECEMBER 2021]**. The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, otherwise 1 when some recording is scheduled (at any time in the future). Useful to indicate if a recording is planned. See https://developers.homebridge.io/#/characteristic/ProgramMode
+* **Program Mode**: **[COMING SOON]**. The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, otherwise 1 when some recording is scheduled (at any time in the future). Useful to indicate if a recording is planned. See https://developers.homebridge.io/#/characteristic/ProgramMode
 
 * **Remote Key**: Remote control keys sent by the Apple TV Remote. Cannot be Read, Shortcuts displays `Operation not supported` (this characteristic does not support reading of its state). See https://developers.homebridge.io/#/characteristic/RemoteKey
 
