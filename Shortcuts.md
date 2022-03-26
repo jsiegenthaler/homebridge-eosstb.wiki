@@ -25,11 +25,11 @@ In the Shortcuts app or the Home app, search for **Get the state of HomeName** t
 
 * **Picture Mode**: The set-top box picture mode, always 1 (STANDARD) unless [customPictureMode](https://github.com/jsiegenthaler/homebridge-eosstb#extra-functions) is active. In customPictureMode: one of  0 (IDLE), 1 (ONGOING_NDVR), 2 (ONGOING_LOCALDVR). See https://developers.homebridge.io/#/characteristic/PictureMode for standard values. DEPRECATED: as of v1.3.0, customPictureMode is replaced by **In Use**. customPictureMode will be removed in a future version.
 
-* **Power Mode Selection**: Menu command sent by the accessory. Cannot be Read, Shortcuts displays `Operation not supported` (this characteristic does not support reading of its state). See https://developers.homebridge.io/#/characteristic/PowerModeSelection
+* **Power Mode Selection**: Menu command sent by the accessory. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/PowerModeSelection
 
 * **Program Mode**: **[COMING SOON]**. The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, otherwise 1 when some recording is scheduled (at any time in the future). Useful to indicate if a recording is planned. See https://developers.homebridge.io/#/characteristic/ProgramMode
 
-* **Remote Key**: Remote control keys sent by the Apple TV Remote. Cannot be Read, Shortcuts displays `Operation not supported` (this characteristic does not support reading of its state). See https://developers.homebridge.io/#/characteristic/RemoteKey
+* **Remote Key**: Remote control keys sent by the Apple TV Remote. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/RemoteKey
 
 * **Sleep Discovery Mode**: The set-top box sleep discovery mode, indicates whether the box can be found when sleeping (powered off). One of 0 (NOT_DISCOVERABLE) or 1 (ALWAYS_DISCOVERABLE). Set by default to 1. See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
