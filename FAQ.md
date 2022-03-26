@@ -23,7 +23,8 @@
 </details>
 
 <details><summary>Why can I not enter short or long channel names?</summary><br>
-> The Horizon TV platform requires that a set-top box name be between 3 and 14 characters long. The eosstb plugin will expand the name if shorter than 3 characters, and truncate the name if longer than 3 characters.
+
+> The Horizon TV platform requires that a set-top box name be between 3 and 14 characters long. The eosstb plugin will expand the name if shorter than 3 characters, and truncate the name if longer than 14 characters.
 </details>
 
 <details><summary>How many favorite channels can I display on my iOS device?</summary><br>
