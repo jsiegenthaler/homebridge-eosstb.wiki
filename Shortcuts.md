@@ -66,8 +66,8 @@ You can only control the items accessible through the Home app accessory tile. U
 
 ## Action: Show Remote Control (part of Apple TV Remote)
 The EOSSTB can also be controlled by the iOS Remote Control. 
-In the Shortcuts app, search for *Apple TV Remote* action category, then select **Show Remote Control**. 
+In the Shortcuts app, search for **Apple TV Remote** action category, then select **Show Remote Control**. 
 
-Running the action *Show remote control for (Apple TV)* will open the iOS remote control. `Apple TV` is shown to indicate you should select an Apple TV, but you do not have to. Leave the Apple TV input empty, or pass an empty Magic Variable to open the remote control with the last used device selected.
+Running the action **Show remote control for (Apple TV)** will open the iOS remote control. `Apple TV` is shown to indicate you should select an Apple TV, but you do not have to. Leave the Apple TV input empty, or pass an empty Magic Variable to open the remote control with the last used device selected.
 
 NOTE: was working in iOS 14, appears to be broken in iOS 15. When running **Show remote control for (Apple TV)** with no Apple TV selected, an error is displayed: "Could Not Run Show Remote Control - An unknown error occured"
