@@ -55,7 +55,8 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 
 ## Action: Control HomeName
 <img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/Shortcuts.png" alt="Shortcuts" height="400" align="right">
-Displays initially as *Set Scenes and Accessories*. Tap on `Set Scenes and Accessories` to select the desired accessory.
+
+Displays initially as **Set Scenes and Accessories**. Tap on `Scenes and Accessories` to select the desired accessory.
 
 You can only control the items accessible through the Home app accessory tile. Unfortunately, this is an Apple limitation. Hopefully Apple will improve Shortcut’s control in the future. Press and hold to adjust the accessory. Supported accessory control capabilities for the EOSSTB are:
 
