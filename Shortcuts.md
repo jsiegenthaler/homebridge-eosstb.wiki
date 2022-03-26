@@ -1,10 +1,23 @@
-The set-top box state can be read and controlled in the iOS Shortcuts app and in the Home app. I have added as many characteristics as possible to provide for maximum flexibility. The set-top box can be controlled by an individual shortcut, or by an automation, as follows:
-
-## Get: Reading the Current State of the Set-Top Box
-
 <img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/ShortcutsActions.png" alt="ShortcutsActions" height="400" align="right">
+The set-top box state can be read and controlled in the iOS Shortcuts app and in the Home app. I have added as many characteristics as possible to 
+provide for maximum flexibility. Please note that the descriptions below are written for iOS 15.4, older iOS version may have slightly different displayed text.
 
-In the Shortcuts app or the Home app, search for **Get the state of HomeName** then select **Get SetTopBoxName Characteristic**, where Characteristic is one of the following supported characteristics:
+## Supported Shortcut Actions
+The shortcut actions supported for a TV accessory are:
+
+
+* Get the state of HomeName
+* Control HomeName
+
+Shortcut actions are part of the iOS operating system and are thus under the control of Apple. Only Apple can add more actions.
+
+To see the available actions, search for **Home** in the Shortcuts app or the Home app. Select the desired action from the displayed list to use it.
+
+
+
+## Action: Get the state of HomeName
+Displays initially as **Get Accessory State**. Tap on `Accessory State` to select the desired accessory, then select on the displayed characteristic to select the desired characteristic. Supported accessory characteristics for the EOSSTB are:
+
 * **Active**: The set-top box current power state, On or Off. One of 0 (INACTIVE) or 1 (ACTIVE). Note that shortcuts displays `Off` for INACTIVE (instead of 0), and `On` for ACTIVE (instead of 1). See https://developers.homebridge.io/#/characteristic/Active
 
 * **Active Identifier**: The set-top box current selected channel, 0 is the first in the list, 1 the next, and so on. Input 999 is used when the input is unknown. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
@@ -15,7 +28,7 @@ In the Shortcuts app or the Home app, search for **Get the state of HomeName** t
 
 * **Current Media State**: The set-top box current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). LOADING is set when current program is playing at negative speeds (rewind) or positive speeds (fast-forward). See. https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
-* **In Use**: **[Added in v1.3.0]** The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on, or when it is turned off and is still recording to the local hard drive (if fitted). Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. See https://developers.homebridge.io/#/characteristic/InUse
+* **In Use**: The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on, or when it is turned off and is still recording to the local hard drive (if fitted). Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/InUse
 
 * **Input Device Type**: The set-top box current input device type, to indicate if playing live TV or a recording. One of 1 (TV) for linear TV and the review buffer, and 4 (PLAYBACK) for replay TV or local or network recordings. Other values are not used. **[Added in v1.3.0]** See https://developers.homebridge.io/#/characteristic/InUse
 
@@ -27,15 +40,15 @@ In the Shortcuts app or the Home app, search for **Get the state of HomeName** t
 
 * **Power Mode Selection**: Menu command sent by the accessory. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/PowerModeSelection
 
-* **Program Mode**: **[COMING SOON]**. The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, otherwise 1 when some recording is scheduled (at any time in the future). Useful to indicate if a recording is planned. See https://developers.homebridge.io/#/characteristic/ProgramMode
+* **Program Mode**: The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, otherwise 1 when some recording is scheduled (at any time in the future). Useful to indicate if a recording is planned. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/ProgramMode
 
 * **Remote Key**: Remote control keys sent by the Apple TV Remote. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/RemoteKey
 
 * **Sleep Discovery Mode**: The set-top box sleep discovery mode, indicates whether the box can be found when sleeping (powered off). One of 0 (NOT_DISCOVERABLE) or 1 (ALWAYS_DISCOVERABLE). Set by default to 1. See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
-* **Status Active**: **[COMING SOON]** The set-top box network status. ACTIVE when box is connected to the network and is reachable, or NOT_ACTIVE if the box is not reachable. Useful to indicate if the box is physically powered on and the network is working. One of 0 (NOT_ACTIVE) or 1 (ACTIVE). Note that shortcuts display this characteristic in IF actions as two values: `Is Active` and `Is Not Active`. See https://developers.homebridge.io/#/characteristic/StatusActive
+* **Status Active**: The set-top box network status. ACTIVE when box is connected to the network and is reachable, or NOT_ACTIVE if the box is not reachable. Useful to indicate if the box is physically powered on and the network is working. One of 0 (NOT_ACTIVE) or 1 (ACTIVE). Note that shortcuts display this characteristic in IF actions as two values: `Is Active` and `Is Not Active`. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/StatusActive
 
-* **Status Fault**: **[COMING SOON]** The set-top box general fault status. NO_FAULT when box is connected to the mqtt service, or GENERAL_FAULT if the backend servers are not reachable or the mqtt service has become disconnected for any reason. Useful to help track mqtt disconnects via automations. One of 0 (NO_FAULT) or 1 (GENERAL_FAULT). Note that shortcuts displays `No` for NO_FAULT (instead of 0), and `Yes` for GENERAL_FAULT (instead of 1). See https://developers.homebridge.io/#/characteristic/StatusFault
+* **Status Fault**: The set-top box general fault status. NO_FAULT when box is connected to the mqtt service, or GENERAL_FAULT if the backend servers are not reachable or the mqtt service has become disconnected for any reason. Useful to help track mqtt disconnects via automations. One of 0 (NO_FAULT) or 1 (GENERAL_FAULT). Note that shortcuts displays `No` for NO_FAULT (instead of 0), and `Yes` for GENERAL_FAULT (instead of 1). Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/StatusFault
 
 * **Target Media State**: The set-top box target media state, one of 0 (PLAY), 1 (PAUSE) or 2 (STOP). See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
@@ -43,16 +56,20 @@ In the Shortcuts app or the Home app, search for **Get the state of HomeName** t
 
 <img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/Shortcuts.png" alt="Shortcuts" height="400" align="right">
 
-### Controlling via the Accessory
-In the Shortcuts app or the Home app, search for **Control HomeName** then select **Set SetTopBoxName**
-You can only control the items accessible through the Home app tile. Unfortunately, this is an Apple limitation. Hopefully Apple will improve Shortcut’s control in the future. Press and hold to adjust the accessory. Possible controllable items are:
+### Action: Control HomeName
+Displays initially as **Set Scenes and Accessories**. Tap on `Set Scenes and Accessories` to select the desired accessory.
 
-* **Active**: Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
+You can only control the items accessible through the Home app accessory tile. Unfortunately, this is an Apple limitation. Hopefully Apple will improve Shortcut’s control in the future. Press and hold to adjust the accessory. Supported accessory control capabilities for the EOSSTB are:
 
-* **Active Identifier**: The selected channel, 0 is the first in the list, 1 the next, and so on. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
+* **Active**: The power button. Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
+
+* **Active Identifier**: The channel list (also known as input list). In the channel list, the Active Identifier 0 is the first in the list, 1 the next, and so on. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
 
 
-### Controlling via the iOS Remote-Control
-In the Shortcuts app, search for **Apple TV Remote** then select **Show Remote Control**. 
+### Action: Show Remote Control (part of Apple TV Remote)
+The EOSSTB can also be controlled by the iOS Remote Control. 
+In the Shortcuts app, search for **Apple TV Remote** action category, then select **Show Remote Control**. 
 
-Running the action **Show remote control for (Apple TV)** will open the iOS remote control. Apple TV is shown to indicate you should select an Apple TV, but you do not have to. Leave the Apple TV input empty, or pass an empty Magic Variable to open the remote control with the last used device selected.
+Running the action **Show remote control for (Apple TV)** will open the iOS remote control. `Apple TV` is shown to indicate you should select an Apple TV, but you do not have to. Leave the Apple TV input empty, or pass an empty Magic Variable to open the remote control with the last used device selected.
+
+NOTE: was working in iOS 14, appears to be broken in iOS 15. When running **Show remote control for (Apple TV)** with no Apple TV selected, an error is displayed: "Could Not Run Show Remote Control - An unknown error occured"
