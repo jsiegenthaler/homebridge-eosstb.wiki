@@ -28,8 +28,4 @@ You could also create a shortcut which brings up a menu and allows you to select
 2. Name the scene with the desired name, example "BBC".
 3. Then you can say "Hey Siri Set SceneName" and Siri will turn on the respective scene, example "Hey Siri Set BBC". I have found it much more reliable to use "Set" before the scene name, as this prevents Siri being confused by apps with same or similar names.
 
-#### Creative Scene Examples:
-"Hey Siri TV Mute": create an input called Mute, which sends the key code KEY_MUTE"
-"Hey Siri TV Mute": create an input called Mute, which sends the key code KEY_MUTE"
-
 You may find that Scenes may provide you with more natural language control than a shortcut.
