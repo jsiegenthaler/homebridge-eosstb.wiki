@@ -52,11 +52,9 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 
 * **Target Media State**: The set-top box target media state, one of 0 (PLAY), 1 (PAUSE) or 2 (STOP). See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
-## Set: Controlling the Set-Top Box
 
+## Action: Control HomeName
 <img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/Shortcuts.png" alt="Shortcuts" height="400" align="right">
-
-### Action: Control HomeName
 Displays initially as **Set Scenes and Accessories**. Tap on `Set Scenes and Accessories` to select the desired accessory.
 
 You can only control the items accessible through the Home app accessory tile. Unfortunately, this is an Apple limitation. Hopefully Apple will improve Shortcut’s control in the future. Press and hold to adjust the accessory. Supported accessory control capabilities for the EOSSTB are:
@@ -66,7 +64,7 @@ You can only control the items accessible through the Home app accessory tile. U
 * **Active Identifier**: The channel list (also known as input list). In the channel list, the Active Identifier 0 is the first in the list, 1 the next, and so on. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
 
 
-### Action: Show Remote Control (part of Apple TV Remote)
+## Action: Show Remote Control (part of Apple TV Remote)
 The EOSSTB can also be controlled by the iOS Remote Control. 
 In the Shortcuts app, search for **Apple TV Remote** action category, then select **Show Remote Control**. 
 
