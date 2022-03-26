@@ -39,5 +39,5 @@
 
 <details><summary>Why do I get the error "Failed to create session - try again later: 500 Internal Server Error"?</summary><br>
 
-> The EOSSTB plugin uses the same connection as the web app. This error appears if the web app or the iOS app are running. Close the web app and the iOS app and try again.
+> The eosstb plugin uses the same connection as the web app. This error appears if the web app or the iOS app are running. Close the web app and the iOS app and try again.
 </details>
