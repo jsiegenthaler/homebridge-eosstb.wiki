@@ -24,7 +24,7 @@ Luckily, there are ways of overcoming Apple's Siri limitations for Television ch
 You could also create a shortcut which brings up a menu and allows you to select a channel by voice command. Then you just have one shortcut to maintain.
 
 ### Scenes
-1. Create a scene containing the configuration of the Set-Top Box (power and input) and any other items (stereo, lights, blinds). 
+1. Create a scene containing the configuration of the set-top box (power and input) and any other items (stereo, lights, blinds). 
 2. Name the scene with the desired name, example "BBC".
 3. Then you can say "Hey Siri Set SceneName" and Siri will turn on the respective scene, example "Hey Siri Set BBC". I have found it much more reliable to use "Set" before the scene name, as this prevents Siri being confused by apps with same or similar names.
 
