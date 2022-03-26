@@ -26,7 +26,7 @@ You could also create a shortcut which brings up a menu and allows you to select
 ### Scenes
 1. Create a scene containing the configuration of the TV or Audio Receiver box (power and input) and any other items (stereo, lights, blinds). 
 2. Name the scene with the desired name, example "BBC".
-3. Then you can say "Hey Siri sceneName" and Siri will turn on the respective scene, example "Hey Siri BBC".
+3. Then you can say "Hey Siri Set SceneName" and Siri will turn on the respective scene, example "Hey Siri Set BBC". I have found it much more reliable to use "Set SceneName" rather than just the scene name, as this prevents Siri being confused by apps with same or similar names.
 
 #### Creative Scene Examples:
 "Hey Siri TV Mute": create an input called Mute, which sends the key code KEY_MUTE"
