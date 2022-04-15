@@ -2,7 +2,7 @@
 
 > The eosstb plugin supports the following countries:
 >
-> * BE Belgium: Telenet. The Belgium’s call the DCX960 a Telenet TV-Box.
+> * BE Belgium: Telenet. The Belgium’s call the DCX960 a Telenet TV-Box. Telenet has also released a HUMAX 2008C-STB-TN in March 2022.
 > * CH Switzerland: Sunrise UPC Switzerland. The DCX960 is called the Sunrise UPC TV Box. Also known as the EOSSTB.
 > * GB Great Britain: Virgin Media. The DCX960 is called the Virgin TV 360 box, introduced to in August 2020. (this plugin is not for the older Virgin Media TiVo boxes)
 > * IE Ireland: Virgin Media. The DCX960 is called the Virgin TV 360 box,
@@ -14,7 +14,8 @@
 
 <details><summary>What set-top boxes does this plugin support?</summary><br>
 
-> The ARRIS DCX960. The DCX960 has been seen in two variants: a slim variant, without an internal hard drive, and a "fat" or taller variant, which contains a 1TB hard drive. Both work. You can view the internals of a DCX960 here: https://www.youtube.com/watch?v=6isteKO4zxI&t=586s
+> The ARRIS DCX960 and the HUMAX 2008C-STB-TN (released March 2022). The DCX960 has been seen in two variants: a slim variant, without an internal hard drive, and a "fat" or taller variant, which contains a 1TB hard drive. Both work. You can view the internals of a DCX960 here: https://www.youtube.com/watch?v=6isteKO4zxI&t=586s
+The HUMAX 2008C-STB-TN was first seen in Telenet Belgium in March 2022.
 </details>
 
 <details><summary>Why can I not use this plugin on the Virgin TV V6 box? It is also a DCX960.</summary><br>
