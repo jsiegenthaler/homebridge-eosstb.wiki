@@ -5,7 +5,7 @@ You can control the set-top box by using the name:
 * "Hey Siri, turn off SetTopBoxName": turns off the set-top box
 * "Hey Siri, start SetTopBoxName": turns on the set-top box
 * "Hey Siri, stop SetTopBoxName": turns off the set-top box
-* "Hey Siri, pause SetTopBoxName": Siri says "Stopping on the SetTopBoxName" and shows an AirPlay Connecting dialog but doesn't do anything
+* "Hey Siri, pause SetTopBoxName": Siri says "Sorry, I couldn't find that speaker" and does nothing
 
 
 As you can see, the commands are limited to power on and off. Unfortunately, this is an Apple limitation. 
