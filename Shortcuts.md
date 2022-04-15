@@ -16,7 +16,7 @@ To see the available actions, search for **Home** in the Shortcuts app or the Ho
 
 
 ## Action: Get the state of HomeName
-Displays initially as **Get Accessory State**. Tap on `Accessory State` to select the desired accessory, then select on the displayed characteristic to select the desired characteristic. Supported accessory characteristics for the EOSSTB are:
+Displays initially as **Get Accessory State**. Tap on `Accessory State` to select the desired accessory, then select on the displayed characteristic to select the desired characteristic. Supported accessory characteristics for the set-top box are:
 
 * **Active**: The set-top box current power state, On or Off. One of 0 (INACTIVE) or 1 (ACTIVE). Note that shortcuts displays `Off` for INACTIVE (instead of 0), and `On` for ACTIVE (instead of 1). See https://developers.homebridge.io/#/characteristic/Active
 
@@ -58,7 +58,7 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 
 Displays initially as **Set Scenes and Accessories**. Tap on `Scenes and Accessories` to select the desired accessory.
 
-You can only control the items accessible through the Home app accessory tile. Unfortunately, this is an Apple limitation. Hopefully Apple will improve Shortcut’s control in the future. Press and hold to adjust the accessory. Supported accessory control capabilities for the EOSSTB are:
+You can only control the items accessible through the Home app accessory tile. Unfortunately, this is an Apple limitation. Hopefully Apple will improve Shortcut’s control in the future. Press and hold to adjust the accessory. Supported accessory control capabilities for the set-top box are:
 
 * **Active**: The power button. Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
 
@@ -66,9 +66,9 @@ You can only control the items accessible through the Home app accessory tile. U
 
 
 ## Action: Show Remote Control (part of Apple TV Remote)
-The EOSSTB can also be controlled by the iOS Remote Control. 
+The set-top box can also be controlled by the iOS Remote Control. 
 In the Shortcuts app, search for **Apple TV Remote** action category, then select **Show Remote Control**. 
 
 Running the action **Show remote control for (Apple TV)** will open the iOS remote control. `Apple TV` is shown to indicate you should select an Apple TV, but you do not have to. Leave the Apple TV input empty, or pass an empty Magic Variable to open the remote control with the last used device selected.
 
-NOTE: was working in iOS 14, appears to be broken in iOS 15. When running **Show remote control for (Apple TV)** with no Apple TV selected, an error is displayed: "Could Not Run Show Remote Control - An unknown error occured"
+NOTE: was working in iOS 14, appears to be broken in iOS 15. When running **Show remote control for (Apple TV)** with no Apple TV selected, an error is displayed: "Could Not Run Show Remote Control - An unknown error occurred"
