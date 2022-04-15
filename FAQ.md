@@ -14,8 +14,7 @@
 
 <details><summary>What set-top boxes does this plugin support?</summary><br>
 
-> The ARRIS DCX960 and the HUMAX 2008C-STB-TN (released March 2022). The DCX960 has been seen in two variants: a slim variant, without an internal hard drive, and a "fat" or taller variant, which contains a 1TB hard drive. Both work. You can view the internals of a DCX960 here: https://www.youtube.com/watch?v=6isteKO4zxI&t=586s
-The HUMAX 2008C-STB-TN was first seen in Telenet Belgium in March 2022.
+> The ARRIS DCX960 and the HUMAX 2008C-STB-TN (released March 2022). The DCX960 has been seen in two variants: a slim variant, without an internal hard drive, and a "fat" or taller variant, which contains a 1TB hard drive. Both work. You can view the internals of a DCX960 here: https://www.youtube.com/watch?v=6isteKO4zxI&t=586s . The HUMAX 2008C-STB-TN was first seen in Telenet Belgium in March 2022.
 </details>
 
 <details><summary>Why can I not use this plugin on the Virgin TV V6 box? It is also a DCX960.</summary><br>
