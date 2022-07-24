@@ -1,6 +1,6 @@
 <img src="https://github.com/jsiegenthaler/eosstb/blob/master/pics/ShortcutsActions.png" alt="ShortcutsActions" height="400" align="right">
 The set-top box state can be read and controlled in the iOS Shortcuts app and in the Home app. I have added as many characteristics as possible to 
-provide for maximum flexibility. Please note that the descriptions below are written for iOS 15.4, older iOS version may have slightly different displayed text.
+provide for maximum flexibility. Please note that the descriptions below are written for iOS 15.6, older iOS version may have slightly different displayed text.
 
 ## Supported Shortcut Actions
 The shortcut actions supported for a TV accessory are:
