@@ -3,7 +3,7 @@
 > The eosstb plugin supports the following countries:
 >
 > * BE Belgium: Telenet. The Belgium’s call the DCX960 a Telenet TV-Box. Telenet has also released a HUMAX 2008C-STB-TN in March 2022.
-> * CH Switzerland: Sunrise UPC Switzerland. The DCX960 is called the Sunrise UPC TV Box. Also known as the EOSSTB.
+> * CH Switzerland: Sunrise Switzerland. The DCX960 is called the Sunrise TV Box. Also known as the EOSSTB.
 > * GB Great Britain: Virgin Media. The DCX960 is called the Virgin TV 360 box, introduced in August 2020. (this plugin is not for the older Virgin Media TiVo boxes)
 > * IE Ireland: Virgin Media. The DCX960 is called the Virgin TV 360 box,
 > * NL Netherlands: Ziggo. Here the DCX960 is called the Mediabox Next.
