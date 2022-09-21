@@ -40,4 +40,8 @@
 <details><summary>Why do I get the error "Failed to create session - try again later: 500 Internal Server Error"?</summary><br>
 
 > The eosstb plugin uses the same connection as the web app. This error appears if the web app or the iOS app are running. Close the web app and the iOS app and try again.
+
+<details><summary>Why can I not log on to Telenet? I get an error "location url empty!"</summary><br>
+
+> In August 2022, Telenet changed their logon methods. Older logons using usernames like “a00####” no longer work. You must use an email for your Telenet account username. Please use the Telenet TV ap to update your logon username.
 </details>
