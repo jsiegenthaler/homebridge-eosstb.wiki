@@ -28,7 +28,7 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 
 * **Current Media State**: The set-top box current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). LOADING is set when current program is playing at negative speeds (rewind) or positive speeds (fast-forward). See. https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
-* **In Use**: The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on, or when it is turned off and is still recording to the local hard drive (if fitted). Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/InUse
+* **In Use**: The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on [~~, or when it is turned off and is still recording to the local hard drive (if fitted)~~]. Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/InUse **NOTE: From v2 the recording state cannot currently be determined due to backend changes.**
 
 * **Input Device Type**: The set-top box current input device type, to indicate if playing live TV or a recording. One of 1 (TV) for linear TV and the review buffer, and 4 (PLAYBACK) for replay TV or local or network recordings. Other values are not used. **[Added in v1.3.0]** See https://developers.homebridge.io/#/characteristic/InUse
 
@@ -36,11 +36,11 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 
 * **Name**: The set-top box name as at last restart of Homebridge. See https://developers.homebridge.io/#/characteristic/Name
 
-* **Picture Mode**: The set-top box picture mode, always 1 (STANDARD) unless [customPictureMode](https://github.com/jsiegenthaler/homebridge-eosstb#extra-functions) is active. In customPictureMode: one of  0 (IDLE), 1 (ONGOING_NDVR), 2 (ONGOING_LOCALDVR). See https://developers.homebridge.io/#/characteristic/PictureMode for standard values. DEPRECATED: as of v1.3.0, customPictureMode is replaced by **In Use**. customPictureMode will be removed in a future version.
+* ~~**Picture Mode**~~: **DEPRECATED AS OF v2.0.0** The set-top box picture mode, always 1 (STANDARD) unless [customPictureMode](https://github.com/jsiegenthaler/homebridge-eosstb#extra-functions) is active. In customPictureMode: one of  0 (IDLE), 1 (ONGOING_NDVR), 2 (ONGOING_LOCALDVR). See https://developers.homebridge.io/#/characteristic/PictureMode for standard values. DEPRECATED: as of v1.3.0, customPictureMode is replaced by **In Use**. customPictureMode will be removed in a future version. **DEPRECATED: Not supported in v2 as of November 2022 due to backend changes.**
 
 * **Power Mode Selection**: Menu command sent by the accessory. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/PowerModeSelection
 
-* **Program Mode**: The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, otherwise 1 when some recording is scheduled (at any time in the future). Useful to indicate if a recording is planned. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/ProgramMode
+* ~~**Program Mode**~~: **DEPRECATED AS OF v2.0.0** The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, otherwise 1 when some recording is scheduled (at any time in the future). Useful to indicate if a recording is planned. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/ProgramMode **DEPRECATED: Not supported in v2 as of November 2022 due to backend changes.**
 
 * **Remote Key**: Remote control keys sent by the Apple TV Remote. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/RemoteKey
 
