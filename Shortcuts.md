@@ -36,11 +36,11 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 
 * **Name**: The set-top box name as at last restart of Homebridge. See https://developers.homebridge.io/#/characteristic/Name
 
-* ~~**Picture Mode**~~: **DEPRECATED AS OF v2.0.0** The set-top box picture mode, always 1 (STANDARD) unless [customPictureMode](https://github.com/jsiegenthaler/homebridge-eosstb#extra-functions) is active. In customPictureMode: one of  0 (IDLE), 1 (ONGOING_NDVR), 2 (ONGOING_LOCALDVR). See https://developers.homebridge.io/#/characteristic/PictureMode for standard values. DEPRECATED: as of v1.3.0, customPictureMode is replaced by **In Use**. customPictureMode will be removed in a future version. **DEPRECATED: Not supported in v2 as of November 2022 due to backend changes.**
+* **Picture Mode**: The set-top box picture mode, always 1 (STANDARD). See https://developers.homebridge.io/#/characteristic/PictureMode for standard values. NOTE: A customPicturemode was previously used together with this characteristic. As of v1.3.0, customPictureMode is replaced by **In Use**. customPictureMode has been deprecated in v2.0.0
 
 * **Power Mode Selection**: Menu command sent by the accessory. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/PowerModeSelection
 
-* ~~**Program Mode**~~: **DEPRECATED AS OF v2.0.0** The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, otherwise 1 when some recording is scheduled (at any time in the future). Useful to indicate if a recording is planned. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/ProgramMode **DEPRECATED: Not supported in v2 as of November 2022 due to backend changes.**
+* **Program Mode**: The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, otherwise 1 when some recording is scheduled (at any time in the future). Useful to indicate if a recording is planned. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/ProgramMode
 
 * **Remote Key**: Remote control keys sent by the Apple TV Remote. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/RemoteKey
 
