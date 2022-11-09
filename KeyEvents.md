@@ -43,7 +43,7 @@ The list of keys below are listed in approximately the same order as the physica
 
 * **MediaStop**: Stops the currently playing program
 
-* **0-9**: The 10 numbers on the number keypad **[1]**, **[2]** ... **[9]**, **[0]** on the remote control. User to directly access channels.
+* **0-9**: The 10 numbers on the number keypad **[1]**, **[2]**, **[3]**, **[4]**, **[5]**, **[6]**, **[7]**, **[8]**, **[9]**, **[0]** on the remote control. User to directly access channels.
 
 * **Red**, **Green**, **Yellow**, **Blue**: The four coloured buttons found on GB and IE remote controls, to access special TV functions
 
