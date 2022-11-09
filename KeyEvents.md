@@ -31,9 +31,9 @@ The list of keys below are listed in approximately the same order as the physica
 
 * **ChannelDown**: Move down the channel list by one channel, same as the **[\\/]** (Channel Down) button on the set-top box remote
 
-* **MediaPause**: Toggles between Pause and Play of the currently playing program. Same as the **[>||]** (Play/Pause) button on the set-top box remote
+* **MediaPause**: Toggles between Pause and Play of the currently playing program. Same as the **[>|| ]** (Play/Pause) button on the set-top box remote
 
-* **MediaPlayPause**: Toggles between Pause and Play of the currently playing program. Same as the **[>||]** (Play/Pause) button on the set-top box remote
+* **MediaPlayPause**: Toggles between Pause and Play of the currently playing program. Same as the **[>|| ]** (Play/Pause) button on the set-top box remote
 
 * **MediaRewind**: Rewinds the currently playing program. Same as the **[<<]** (Rewind) button on the set-top box remote
 
