@@ -41,9 +41,10 @@ Note that the standard Apple TV Remote is limited and does not provide buttons f
 
 * **MediaStop**: Stops the currently playing program
 
+* **0-9**: The 10 numbers on the number keypad (1,2,3,4,5,6,7,8,9,0) on the remote control. User to directly access channels.
+
 * **Red**, **Green**, **Yellow**, **Blue**: The four coloured buttons found on GB and IE remote controls, to access special TV functions
 
 ## Unknown Keys
 If you know of the KeyEvents for these keys, please let me know:
 * VoiceControl - the remote control button to activate voice control
-* Number keypad - the 0...9 number buttons
