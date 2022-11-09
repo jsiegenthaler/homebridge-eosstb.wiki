@@ -3,6 +3,10 @@ A collection of known key event commands that control the set-top box via mqtt. 
 
 Note that the standard Apple TV Remote is limited and does not provide buttons for all possible commands. You can map different commands for single or double tap of the remote buttons.
 
+* **Power**: Turns the system on or off. Same as the **[Power]** button on the top of the set-top box remote
+
+* **NextUserProfile**: Displays the profiles and moves to the next profile. Same as the **[Profile]** button on the right side of the set-top box remote
+
 * **MediaTopMenu**: Displays the top menu page (home page) on the TV. Same as the **[Home]** button on the set-top box remote
 
 * **Guide**: Displays the **TV GUIDE** page on the TV. Same as the **[Guide]** button on the set-top box remote
@@ -41,6 +45,5 @@ Note that the standard Apple TV Remote is limited and does not provide buttons f
 
 ## Unknown Keys
 If you know of the KeyEvents for these keys, please let me know:
-* Profiles - the profile selection button on the side of the remote
 * VoiceControl - the remote control button to activate voice control
 * Number keypad - the 0...9 number buttons
