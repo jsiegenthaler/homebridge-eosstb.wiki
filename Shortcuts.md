@@ -30,7 +30,7 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 
 * **In Use**: The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on, or when it is turned off and is still recording to the local hard drive (if fitted). Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/InUse
 
-* **Input Device Type**: The set-top box current input device type, to indicate if playing live TV or a recording. One of 1 (TV) for linear TV and the review buffer, and 4 (PLAYBACK) for replay TV or local or network recordings. Other values are not used. **[Added in v1.3.0]** See https://developers.homebridge.io/#/characteristic/InUse
+* **Input Device Type**: The set-top box current input device type, to indicate if playing live TV or a recording. One of 1 (TV) for linear TV and the review buffer, and 4 (PLAYBACK) for replay TV or local or network recordings. Other values are not used. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/InUse
 
 * **Input Source Type**: **[IN WORK, COMING SOON]** The set-top box current source type, one of 0 (OTHER) for replay TV, 3 (TUNER) for linear TV, and 10 (APPLICATION) for apps such as Netflix, YouTube. Other values are not used. See https://developers.homebridge.io/#/characteristic/InUse
 
