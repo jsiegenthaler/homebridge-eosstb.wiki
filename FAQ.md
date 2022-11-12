@@ -54,5 +54,5 @@
 
 <details><summary>Why is the plugin not working after 13 October 2022?</summary><br>
 
-> On 13 October 2022, the backend systems changed. The plugin had to be rewritten, and the new version was released as v2.0. Plugin v2.0 or later is required after 13 October 2022.
+> On 13 October 2022, the backend systems changed. The plugin had to be rewritten, and the new version was released in mid November as v2.0. Plugin v2.0 or later is required after 13 October 2022.
 </details>
