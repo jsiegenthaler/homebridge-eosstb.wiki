@@ -44,10 +44,15 @@
 
 <details><summary>Why do I get the error "Failed to create session - try again later: 500 Internal Server Error"?</summary><br>
 
-> The eosstb plugin uses the same connection as the web app. This error appears if the web app or the iOS app are running. Close the web app and the iOS app and try again.
+> The eosstb plugin uses the same connection as the web app. This error can appear if the mqtt sessions are rejected by the back end system, which might be because other sessions are in use. The plugin will try and reconnect if this error appears, and often reconnections are successful. You can also close any web apps to reduce the number of mqtt sessions in use.
 </details>
 
 <details><summary>Why can I not log on to Telenet? I get an error "location url empty!" in the Homebridge logs</summary><br>
 
 > In September 2022, Telenet changed their logon methods. Older logons using usernames like “a00####” no longer work. You must use an email for your Telenet account username. Please use the Telenet TV app to update your username to an email address.
+</details>
+
+<details><summary>Why is the plugin not working after 13 October 2022?</summary><br>
+
+> On 13 October 2022, the backend systems changed. The plugin had to be rewritten, and the new version was released as v2.0. Plugin v2.0 or later is required after 13 October 2022.
 </details>
