@@ -27,22 +27,17 @@
 > The Horizon TV platform requires that a set-top box name be between 3 and 14 characters long. The eosstb plugin will expand the name if shorter than 3 characters, and truncate the name if longer than 14 characters.
 </details>
 
-<details><summary>Why can I not enter short or long channel names?</summary><br>
-
-> The Horizon TV platform requires that a set-top box name be between 3 and 14 characters long. The eosstb plugin will expand the name if shorter than 3 characters, and truncate the name if longer than 14 characters.
-</details>
-
 <details><summary>How many favorite channels can I display on my iOS device?</summary><br>
 
 > Between 3 and 95. The Horizon TV platform requires that you have a minimum of 3 channels in a favorite channel list. Apple HomeKit limits the maximum amount of services per accessory to 100, of which only 95 can be made available as channels in the eosstb plugin (as the other services are used for control of the accessory).
 </details>
 
-<details><summary>Can I renamed channels?</summary><br>
+<details><summary>How can I rename channels?</summary><br>
 
 > The Apple Home app supports renaming of channels, however the set-top box does not provide any capability to rename TV channels. Any renaming done in the Home app is thus applicable only for in HomeKit, for all Apple devices in your home. Note that the channel list is reloaded on every restart of Homebridge, and thus any renamed channels in the Home app are reverted to their standard names after a Homebridge restart.
 </details>
 
-<details><summary>Can I hide channels in HomeKit?</summary><br>
+<details><summary>How can I hide and unhide channels in HomeKit?</summary><br>
 
 > The Apple Home app supports hiding of channels. Open the accessory settings in the Home app, and remove the check mark on the desired channel to hide the channel. Any hiding of channels in the Home app is applicable only for HomeKit, the channel is not removed from the set-top boxes channel list. If you wish to remove a channel from the set-top boxes channel list, use a profile and edit the profile on the TV directly, or in your TV provider's web app. Note that the channel list is reloaded on every restart of Homebridge, and thus any hidden channels in the Home app are reverted back to being visible after a Homebridge restart.
 </details>
