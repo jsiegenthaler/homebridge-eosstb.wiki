@@ -52,7 +52,7 @@
 > In September 2022, Telenet changed their logon methods. Older logons using usernames like “a00####” no longer work. You must use an email for your Telenet account username. Please use the Telenet TV app to update your username to an email address.
 </details>
 
-<details><summary>Why is the plugin not working after 13 October 2022?</summary><br>
+<details><summary>Why is the v1 version of this plugin not working after 13 October 2022?</summary><br>
 
-> On 13 October 2022, the backend systems changed. The plugin had to be rewritten, and the new version was released in mid November as v2.0. Plugin v2.0 or later is required after 13 October 2022.
+> On 13 October 2022, the backend systems changed. The plugin had to be rewritten, and the new v2.0 version was released on 14 November 2022. Please use v2.0 or later.
 </details>
