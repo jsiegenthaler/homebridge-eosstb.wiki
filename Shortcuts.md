@@ -30,6 +30,8 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 
 * **Current Media State**: The set-top box current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). LOADING is set when current program is playing at negative speeds (rewind) or positive speeds (fast-forward). See. https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
+* **Custom**: This plugin has one custom characteristic: **Active Identifier Name**, which contains the current channel name. Due to Apple HomeKit restrictions, all custom characteristics appear with the name **Custom** in the Shortcuts app. The Shortcuts app allows you to read these characteristics. Select each in turn to determine what the value is.
+
 * **In Use**: The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on, or when it is turned off and is still recording to the local hard drive (if fitted). Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/InUse
 
 * **Input Device Type**: The set-top box current input device type, to indicate if playing live TV a recording. One of 0 (1 (TV) for linear TV and the review buffer, 2 (TUNER) for radio stations, and 4 (PLAYBACK) for replay TV or local or network recordings. Other values are not used. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/InUse
