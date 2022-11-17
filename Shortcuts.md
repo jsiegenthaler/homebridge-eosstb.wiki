@@ -22,6 +22,8 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 
 * **Active Identifier**: The set-top box current selected channel, 0 is the first in the list, 1 the next, and so on. Input 999 is used when the input is unknown. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
 
+* **Active Identifier Name (Custom)**: IN DEVELOPMENT NOVEMBER 2022 The set-top box current selected channel name, as text. This is a custom characteristic. In Shortcuts, it appears with the name **Custom**.
+
 * **Closed Captions**: The set-top box current closed captions state, one of 0 (DISABLED) or 1 (ENABLED). See https://developers.homebridge.io/#/characteristic/ClosedCaptions
 
 * **Configured Name**: The set-top box name. See https://developers.homebridge.io/#/characteristic/ConfiguredName
@@ -46,9 +48,9 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 
 * **Sleep Discovery Mode**: The set-top box sleep discovery mode, indicates whether the box can be found when sleeping (powered off). One of 0 (NOT_DISCOVERABLE) or 1 (ALWAYS_DISCOVERABLE). Set by default to 1. See https://developers.homebridge.io/#/characteristic/SleepDiscoveryMode
 
-* **Status Active**: The set-top box network status. ACTIVE when box is connected to the network and is reachable, or NOT_ACTIVE if the box is not reachable. Useful to indicate if the box is physically powered on and the network is working. One of 0 (NOT_ACTIVE) or 1 (ACTIVE). Note that shortcuts display this characteristic in IF actions as two values: `Is Active` and `Is Not Active`. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/StatusActive
+* **Status Active**: The set-top box current working status. ACTIVE when the set-top box is working without errors, meaning it is connected to the network and is reachable, or NOT_ACTIVE if the box is not reachable. Useful to indicate if the box is physically powered on and working normally. Is visible in the accessory Settings. One of 0 (NOT_ACTIVE) or 1 (ACTIVE). Note that shortcuts display this characteristic in IF actions as two values: `Is Active` and `Is Not Active`. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/StatusActive
 
-* **Status Fault**: The set-top box general fault status. NO_FAULT when box is connected to the mqtt service, or GENERAL_FAULT if the backend servers are not reachable or the mqtt service has become disconnected for any reason. Useful to help track mqtt disconnects via automations. One of 0 (NO_FAULT) or 1 (GENERAL_FAULT). Note that shortcuts displays `No` for NO_FAULT (instead of 0), and `Yes` for GENERAL_FAULT (instead of 1). Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/StatusFault
+* **Status Fault**: The set-top box general fault status. NO_FAULT when box is connected to the mqtt service, or GENERAL_FAULT if the backend servers are not reachable or the mqtt service has become disconnected for any reason, meaning that the box cannot be controlled. One of 0 (NO_FAULT) or 1 (GENERAL_FAULT). Note that shortcuts displays `No` for NO_FAULT (instead of 0), and `Yes` for GENERAL_FAULT (instead of 1). Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/StatusFault
 
 * **Target Media State**: The set-top box target media state, one of 0 (PLAY), 1 (PAUSE) or 2 (STOP). See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
