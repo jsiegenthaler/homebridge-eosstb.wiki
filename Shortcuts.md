@@ -22,15 +22,15 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 
 * **Active Identifier**: The set-top box current selected channel, 0 is the first in the list, 1 the next, and so on. Input 999 is used when the input is unknown. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
 
-* **Active Identifier Name (Custom)**: IN DEVELOPMENT NOVEMBER 2022 The set-top box current selected channel name, as text. This is a custom characteristic. In Shortcuts, it appears with the name **Custom**.
-
 * **Closed Captions**: The set-top box current closed captions state, one of 0 (DISABLED) or 1 (ENABLED). See https://developers.homebridge.io/#/characteristic/ClosedCaptions
 
 * **Configured Name**: The set-top box name. See https://developers.homebridge.io/#/characteristic/ConfiguredName
 
+* **Current Channel Name (Custom)**: IN DEVELOPMENT NOVEMBER 2022 The set-top box current selected channel name. This is a custom characteristic. The name is always populated even if the channel is not in the device channel list. In Shortcuts, it appears with the name **Custom**.
+
 * **Current Media State**: The set-top box current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). LOADING is set when current program is playing at negative speeds (rewind) or positive speeds (fast-forward). See. https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
-* **Custom**: This plugin has one custom characteristic: **Active Identifier Name**, which contains the current channel name. Due to Apple HomeKit restrictions, all custom characteristics appear with the name **Custom** in the Shortcuts app. The Shortcuts app allows you to read these characteristics. Select each in turn to determine what the value is.
+* **Custom**: This plugin has one custom characteristic: **Current Channel Name**, which contains the current channel name. Due to Apple HomeKit restrictions, all custom characteristics appear with the name **Custom** in the Shortcuts app. The Shortcuts app allows you to read custom characteristics. Select each in turn to determine what the value is.
 
 * **In Use**: The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on, or when it is turned off and is still recording to the local hard drive (if fitted). Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/InUse
 
