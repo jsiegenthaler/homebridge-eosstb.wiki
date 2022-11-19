@@ -30,18 +30,22 @@ The set-top box current closed captions state, one of 0 (DISABLED) or 1 (ENABLED
 #### Configured Name
 The set-top box name. See https://developers.homebridge.io/#/characteristic/ConfiguredName
 
+#### Current Channel Id (Custom)
+IN DEVELOPMENT NOVEMBER 2022 The set-top box current selected channel id, normally a text such as SV01234. This is a custom characteristic. The id is always populated even if the channel is not in the HomeKit accessory channel list. useful to find the id of any current channel such as Netflix. In Shortcuts, it appears with the name **[Custom](#custom)**.
+
 #### Current Channel Name (Custom)
-IN DEVELOPMENT NOVEMBER 2022 The set-top box current selected channel name. This is a custom characteristic. The name is always populated even if the channel is not in the device channel list. In Shortcuts, it appears with the name **[Custom](#custom)**.
+IN DEVELOPMENT NOVEMBER 2022 The set-top box current selected channel name. This is a custom characteristic. The name is always populated even if the channel is not in the HomeKit accessory channel list. In Shortcuts, it appears with the name **[Custom](#custom)**.
 
 #### Current Media State
 The set-top box current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). LOADING is set when current program is playing at negative speeds (rewind) or positive speeds (fast-forward). See. https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
 #### Custom
-IN DEVELOPMENT NOVEMBER 2022 Due to Apple HomeKit restrictions, all custom characteristics appear with the name **Custom** in the Shortcuts app. The Shortcuts app allows you to read custom characteristics. To identify a custom characteristic in the Shortcuts app, select each in turn and observe the value to determine which custom characteristic it is.
+IN DEVELOPMENT NOVEMBER 2022 Due to Apple HomeKit restrictions, all custom characteristics appear with the name **Custom** in the Shortcuts app. The Shortcuts app allows you to read the custom characteristics. To identify a custom characteristic in the Shortcuts app, select each in turn and observe the value to determine which custom characteristic it is.
 
 This plugin contains the following custom characteristics: 
 
-* **[Current Channel Name](#current-channel-name-custom)**, which contains the current channel name. 
+* **[Current Channel Id](#current-channel-id-custom)**, which contains the current channel id. 
+* **[Current Channel Name](#current-channel-name-custom)**, which contains the current channel name, as shown on the TV.
 
 #### In Use
 The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on, or when it is turned off and is still recording to the local hard drive (if fitted). Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/InUse
