@@ -58,7 +58,7 @@ The set-top box name as at last restart of Homebridge. See https://developers.ho
 #### Picture Mode
 The set-top box picture mode, always 1 (STANDARD). See https://developers.homebridge.io/#/characteristic/PictureMode
 
-NOTE: A customPicturemode was previously used together with this characteristic. As of v1.3.0, customPictureMode is replaced by **In Use**, and as of v2.0.0 customPictureMode has been removed (deprecated).
+NOTE: A customPicturemode was previously used together with this characteristic. As of v1.3.0, customPictureMode is replaced by **[In Use](#in-use)**, and as of v2.0.0 customPictureMode has been removed (deprecated).
 
 #### Power Mode Selection
 Menu command sent by the accessory. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/PowerModeSelection
