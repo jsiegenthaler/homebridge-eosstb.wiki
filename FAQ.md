@@ -1,3 +1,8 @@
+<details><summary>Why can't I add the accessory to the Home app?</summary><br>
+
+> If trying to add a visible set-top box fails with <add error message here> then this could indicate issues with your Homebridge installation. Multiple users have reported that Homebridge connected over WiFi does not pair the set-top box accessory. The author observes exactly the same situation on Homebridge on a WiFi connected Windows 10 laptop. Accessory is visible but pairing fails. When the laptop is connected via LAN cable, then the accessory is visible and pairing is successful.
+</details>
+
 <details><summary>What countries and TV providers does this plugin support?</summary><br>
 
 > The eosstb plugin supports the following countries:
