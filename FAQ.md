@@ -1,6 +1,6 @@
 <details><summary>Why can't I add the accessory to the Home app?</summary><br>
 
-> If trying to add a visible set-top box fails with <add error message here> then this could indicate issues with your Homebridge installation. Multiple users have reported that Homebridge connected over WiFi does not pair the set-top box accessory. The author observes exactly the same situation on Homebridge on a WiFi connected Windows 10 laptop. Accessory is visible but pairing fails. When the laptop is connected via LAN cable, then the accessory is visible and pairing is successful.
+> If trying to add a visible set-top box fails during the **Connecting to Set-Top Box** step with the error **Unable to Add Accessory - Accessory is not reachable** then this normally indicates issues with your Homebridge installation. Multiple users have reported that Homebridge connected over Wi-Fi does not pair with the set-top box accessory. The author observes exactly the same situation on Homebridge on a Wi-Fi connected Windows 10 laptop. Accessory is visible but pairing fails. When the laptop is connected to the home LAN via an ethernet LAN cable, then the accessory is visible and pairing is successful. For best stability, Homebridge should run on a device connected to your LAN with a physical ethernet LAN cable.
 </details>
 
 <details><summary>What countries and TV providers does this plugin support?</summary><br>
