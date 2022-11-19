@@ -89,9 +89,11 @@ Displays initially as **Set Scenes and Accessories**. Tap on `Scenes and Accesso
 
 You can only control the items accessible through the Home app accessory tile. Unfortunately, this is an Apple limitation. Hopefully Apple will improve Shortcut’s control in the future. Press and hold to adjust the accessory. Supported accessory control capabilities for the set-top box are:
 
-* **Active**: The power button. Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
+#### Active
+The power button. Power state, On or Off. See https://developers.homebridge.io/#/characteristic/Active
 
-* **Active Identifier**: The channel list (also known as input list). In the channel list, the Active Identifier 0 is the first in the list, 1 the next, and so on. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
+#### Active Identifier
+The channel list (also known as the input list). In the channel list, the Active Identifier 0 is the first channel in the list, 1 the next, and so on. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
 
 
 ## Action: Show Remote Control (part of Apple TV Remote)
