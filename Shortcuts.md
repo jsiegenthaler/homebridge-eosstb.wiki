@@ -18,9 +18,9 @@ To see the available actions, search for **Home** in the Shortcuts app or the Ho
 ## Action: Get the state of HomeName
 Displays initially as **Get Accessory State**. Tap on `Accessory State` to select the desired accessory, then select on the displayed characteristic to select the desired characteristic. Supported accessory characteristics for the set-top box are:
 
-* **Active**: The set-top box current power state, On or Off. One of 0 (INACTIVE) or 1 (ACTIVE). Note that shortcuts displays `Off` for INACTIVE (instead of 0), and `On` for ACTIVE (instead of 1). See https://developers.homebridge.io/#/characteristic/Active
+### **Active**: The set-top box current power state, On or Off. One of 0 (INACTIVE) or 1 (ACTIVE). Note that shortcuts displays `Off` for INACTIVE (instead of 0), and `On` for ACTIVE (instead of 1). See https://developers.homebridge.io/#/characteristic/Active
 
-* **Active Identifier**: The set-top box current selected channel, 0 is the first in the list, 1 the next, and so on. Input 999 is used when the input is unknown. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
+### **Active Identifier**: The set-top box current selected channel, 0 is the first in the list, 1 the next, and so on. Input 999 is used when the input is unknown. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
 
 * **Closed Captions**: The set-top box current closed captions state, one of 0 (DISABLED) or 1 (ENABLED). See https://developers.homebridge.io/#/characteristic/ClosedCaptions
 
