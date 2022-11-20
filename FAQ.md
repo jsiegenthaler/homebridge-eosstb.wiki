@@ -1,4 +1,4 @@
-<details><summary>Why does the Home add show Unable to Add Accessory?</summary><br>
+<details><summary>Why does the Home app show "Unable to Add Accessory"?</summary><br>
 
 > If trying to add a visible set-top box fails during the **Connecting to Set-Top Box** step with the error **Unable to Add Accessory - Accessory is not reachable** then this normally indicates issues with your Homebridge installation. Make sure your **Homebridge Settings: > Network > Network Interfaces** are set correctly for the network interface in use by the device running Homebridge. For best stability and reliability, Homebridge should run on a device connected to your LAN via an ethernet port with a physical ethernet cable.
 </details>
