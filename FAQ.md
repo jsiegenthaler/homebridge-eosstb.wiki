@@ -1,3 +1,9 @@
+<details><summary>Why can I not control my set-top box? Accessory is loaded and added to Home, but control is not possible</summary><br>
+
+> If the accessory can be added to the Home app, but you note that control of the set-top box is not possible, then check your Homebridge logs. If no line is found showing "[EOSSTB] mqttClient: Connected: true" then the mqtt session has not connected. Investigations have shown that this is related to Node v18.x and the mqtt client not working together properly. This only affects some, but not all, operating systems. It has been observed to date on a Mac Mini, and on a Raspberry Pi running Linux Bullseye, both running Node v18.x. A downgrade of Node to v16.x solves the issue. The author has raised an [issue #1551 on the MQTT.js client library](https://github.com/mqttjs/MQTT.js/issues/1551). Until the mqtt issue is fixed, please use Node v16.x on your device that runs Homebridge.
+
+</details>
+
 <details><summary>Why does the Home app show "Unable to Add Accessory"?</summary><br>
 
 > If trying to add a visible set-top box fails during the **Connecting to Set-Top Box** step with the error **Unable to Add Accessory - Accessory is not reachable** then this normally indicates issues with your Homebridge installation. Make sure your **Homebridge Settings: > Network > Network Interfaces** are set correctly for the network interface in use by the device running Homebridge. For best stability and reliability, Homebridge should run on a device connected to your LAN via an ethernet port with a physical ethernet cable.
