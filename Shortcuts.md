@@ -31,16 +31,16 @@ The set-top box current closed captions state, one of 0 (DISABLED) or 1 (ENABLED
 The set-top box name. See https://developers.homebridge.io/#/characteristic/ConfiguredName
 
 #### Current Channel Id (Custom)
-IN DEVELOPMENT NOVEMBER/DECEMBER 2022 The set-top box current selected channel id, normally a text such as SV01234. This is a custom characteristic. The id is always populated even if the channel is not in the HomeKit accessory channel list. useful to find the id of any current channel such as Netflix. In Shortcuts, it appears with the name **[Custom](#custom)**.
+IN DEVELOPMENT DECEMBER 2022 The set-top box current selected channel id, normally a text such as SV01234. This is a custom characteristic. The id is always populated even if the channel is not in the HomeKit accessory channel list. useful to find the id of any current channel such as Netflix. In Shortcuts, it appears with the name **[Custom](#custom)**.
 
 #### Current Channel Name (Custom)
-IN DEVELOPMENT NOVEMBER/DECEMBER 2022 The set-top box current selected channel name. This is a custom characteristic. The name is always populated even if the channel is not in the HomeKit accessory channel list. In Shortcuts, it appears with the name **[Custom](#custom)**.
+IN DEVELOPMENT DECEMBER 2022 The set-top box current selected channel name. This is a custom characteristic. The name is always populated even if the channel is not in the HomeKit accessory channel list. In Shortcuts, it appears with the name **[Custom](#custom)**.
 
 #### Current Media State
 The set-top box current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). LOADING is set when current program is playing at negative speeds (rewind) or positive speeds (fast-forward). See. https://developers.homebridge.io/#/characteristic/CurrentMediaState
 
 #### Custom
-IN DEVELOPMENT NOVEMBER/DECEMBER 2022 Due to Apple HomeKit restrictions, all custom characteristics appear with the name **Custom** in the Shortcuts app. The Shortcuts app allows you to read the custom characteristics. To identify a custom characteristic in the Shortcuts app, select each in turn and observe the value to determine which custom characteristic it is.
+IN DEVELOPMENT DECEMBER 2022 Due to Apple HomeKit restrictions, all custom characteristics appear with the name **Custom** in the Shortcuts app. The Shortcuts app allows you to read the custom characteristics. To identify a custom characteristic in the Shortcuts app, select each in turn and observe the value to determine which custom characteristic it is.
 
 This plugin contains the following custom characteristics: 
 
