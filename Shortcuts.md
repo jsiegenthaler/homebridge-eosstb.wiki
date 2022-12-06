@@ -22,7 +22,7 @@ Displays initially as **Get Accessory State**. Tap on `Accessory State` to selec
 The set-top box current power state, On or Off. One of 0 (INACTIVE) or 1 (ACTIVE). Note that shortcuts displays `Off` for INACTIVE (instead of 0), and `On` for ACTIVE (instead of 1). See https://developers.homebridge.io/#/characteristic/Active
 
 #### Active Identifier
-The set-top box current selected channel, 0 is the first in the list, 1 the next, and so on. Input 999 is used when the input is unknown. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
+The set-top box current selected channel, 0 is the first in the list, 1 the next, and so on. Input 99 is used when the input is unknown. See https://developers.homebridge.io/#/characteristic/ActiveIdentifier
 
 #### Closed Captions
 The set-top box current closed captions state, one of 0 (DISABLED) or 1 (ENABLED). See https://developers.homebridge.io/#/characteristic/ClosedCaptions
