@@ -1,7 +1,5 @@
 Welcome to the homebridge-eosstb wiki!
 
-_(work in progress)_
-
 # [FAQ](wiki/FAQ)
 Frequently asked questions. And their answers, of course.
 
