@@ -2,20 +2,20 @@ Welcome to the homebridge-eosstb wiki!
 
 _(work in progress)_
 
-# [FAQ](FAQ)
+# [FAQ](wiki/FAQ)
 Frequently asked questions. And their answers, of course.
 
-# [KeyEvents](KeyEvents)
+# [KeyEvents](wiki/KeyEvents)
 This section of the Wiki provides a reference for all known set-top box mqtt key events
 
-# [Siri](Siri)
+# [Siri](wiki/Siri)
 This section of the Wiki provides a reference on how to use Siri with your set-top box
 
-# [Shortcuts](Shortcuts)
+# [Shortcuts](wiki/Shortcuts)
 This section of the Wiki provides a reference on how to use the Apple Shortcuts app with your set-top box
 
 # [Automations](wiki/Automations)
 This section of the Wiki provides a reference on how to use the set-top box with Home or Personal Automations
 
-# [TV Volume Control](TV-Volume-Control)
+# [TV Volume Control](wiki/TV-Volume-Control)
 This section of the Wiki provides a reference of scripts to control the volume of various TVs
