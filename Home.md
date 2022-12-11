@@ -14,7 +14,7 @@ This section of the Wiki provides a reference on how to use Siri with your set-t
 # [Shortcuts](Shortcuts)
 This section of the Wiki provides a reference on how to use the Apple Shortcuts app with your set-top box
 
-# [Automations](Automations)
+# [Automations](wiki/Automations)
 This section of the Wiki provides a reference on how to use the set-top box with Home or Personal Automations
 
 # [TV Volume Control](TV-Volume-Control)
