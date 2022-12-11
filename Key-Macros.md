@@ -30,6 +30,8 @@ However, a wait is needed after each key press to allow the screen to redraw, an
 
 `Escape Escape Escape MediaTopMenu wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) Enter wait(3000) Enter`
 
+The set-top box seems to miss some key presses sometimes. Increasing the wait time helps.
+
 
 ### Example 2: Selecting a specific Radio Station
 Lorem ipsum, _Coming soon_
