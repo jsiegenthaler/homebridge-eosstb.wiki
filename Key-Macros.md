@@ -18,15 +18,15 @@ A Key Macros needs to have these waits deliberately added to it. The default wai
 ### Example 1: Selecting the Last Played Radio Station
 Using Set-Top Box firmware 4.44, the remote control key sequence for selecting the last played radio station is:
 
-`Home Down Down Down Down Down Down Down OK` which is Home, 7 x Down arrow, then OK.
+`Home Down Down Down Down Down Down Down OK OK` which is Home, 7 x Down arrow, then 2 x OK.
 
-As a key Macro, this becomes
+As a Key Macro, this becomes
 
-`MediaTopMenu ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown Enter`
+`MediaTopMenu ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown Enter Enter`
 
 However, a wait is needed after each key press to allow the screen to redraw. The following has shown to be reliable:
 
-`MediaTopMenu wait(500) ArrowDown wait(500) ArrowDown wait(500) ArrowDown wait(500) ArrowDown wait(500) ArrowDown wait(500) ArrowDown wait(500) ArrowDown wait(500) Enter`
+`Escape Escape Escape MediaTopMenu wait(1000) ArrowDown wait(800) ArrowDown wait(800) ArrowDown wait(800) ArrowDown wait(800) ArrowDown wait(800) ArrowDown wait(800) ArrowDown wait(800) Enter wait(800) Enter`
 
 
 Lorem ipsum, _Coming soon_
