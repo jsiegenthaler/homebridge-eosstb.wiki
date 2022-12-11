@@ -6,8 +6,15 @@ Every known Key Code can be used. Refer to the [KeyEvents wiki page](KeyEvents) 
 
 The default time between each Key Code is 200ms, but can be set to any delay period with a **wait(milliseconds)** command, example: `wait(1000)` waits for 1000ms, which is 1 second.
 
+Key Macros are particularly useful for selecting channels on the TV where no direct selection via a channel number is possible, such as Radio channels.
+
 ## Examples:
 ### Example 1: Selecting the Last Played Radio Station
+Using Set-Top Box firmware 4.44, the remote control key sequence for selecting the last played radio station is:
+
+`Guide Down Down Down Down Down Enter`
+
+
 Lorem ipsum, _Coming soon_
 
 ### Example 2: Selecting a specific Radio Station
