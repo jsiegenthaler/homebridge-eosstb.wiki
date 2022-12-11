@@ -1,3 +1,5 @@
+KeyEvents are also often referred to as Key Codes.
+
 ## Known Keys
 A collection of known key event commands that control the set-top box via mqtt. You can use these to change the remote key mappings of the eosstb plugin if you wish. 
 
