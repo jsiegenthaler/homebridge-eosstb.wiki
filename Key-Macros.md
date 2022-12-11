@@ -12,7 +12,7 @@ Key Macros are particularly useful for selecting channels on the TV where no dir
 
 When using the physical remote control and watching the menu of the set-top box, a person automatically waits until the selection function is displayed or the cursor advances before pressing the next remote control key.
 
-A Key Macros needs to have these waits deliberately added to it. The default wait time between keys is 200ms. The wait time can be specified as any value from 0 to ???, allowing you to set the best wait for the position within the key macro sequence.
+A Key Macros needs to have these waits deliberately added to it. The default wait time between keys is 200ms. The wait time can be specified as any value from 0 to 10000 (0ms to 10000ms, being 0s to 10s), allowing you to set the best wait for the position within the key macro sequence.
 
 ## Examples:
 ### Example 1: Selecting the Last Played Radio Station
