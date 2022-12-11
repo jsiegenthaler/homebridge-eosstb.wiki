@@ -50,3 +50,6 @@ The list of keys below are listed in approximately the same order as the physica
 ## Unknown Keys
 If you know of the KeyEvents for these keys, please let me know:
 * VoiceControl - the remote control button to activate voice control
+
+## Key Macros
+You can send a sequence of keys as a Key Macro (from v2.1.0). See the [Wiki Key Macro page](Key-Macros) for full details
