@@ -24,7 +24,7 @@ As a Key Macro, this becomes
 
 `MediaTopMenu ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown Enter Enter`
 
-However, a wait is needed after each key press to allow the screen to redraw. The following has shown to be reliable:
+However, a wait is needed after each key press to allow the screen to redraw, and it is always good to send a few Escape (Back) key presses to exit any current on-screen menu. The following has shown to be reliable:
 
 `Escape Escape Escape MediaTopMenu wait(1000) ArrowDown wait(1000) ArrowDown wait(1000) ArrowDown wait(1000) ArrowDown wait(1000) ArrowDown wait(1000) ArrowDown wait(1000) ArrowDown wait(1000) Enter wait(1000) Enter`
 
