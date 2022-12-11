@@ -19,4 +19,4 @@ This section of the Wiki provides a reference on how to use the Apple Shortcuts 
 This section of the Wiki provides a reference on how to use the set-top box with Home or Personal Automations.
 
 # [TV Volume Control](wiki/TV-Volume-Control)
-This section of the Wiki provides a reference of scripts to control the volume of various TVs.
+This section of the Wiki provides a reference of scripts to control the volume of various models of TVs.
