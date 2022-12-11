@@ -6,6 +6,9 @@ Frequently asked questions. And their answers, of course.
 # [KeyEvents](wiki/KeyEvents)
 This section of the Wiki provides a reference for all known set-top box mqtt key events
 
+# [Key Macros](wiki/Key-Macros)
+This section of the Wiki provides a reference for key macros
+
 # [Siri](wiki/Siri)
 This section of the Wiki provides a reference on how to use Siri with your set-top box
 
