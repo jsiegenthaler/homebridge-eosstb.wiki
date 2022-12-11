@@ -1,1 +1,1 @@
-[Home](Home) | [FAQ](FAQ) | [KeyEvents](KeyEvents) | [Siri](Siri) | [Shortcuts](Shortcuts) | [Automations](Automations) | [TV Volume Control](TV-Volume-Control)
+[Home](Home) | [FAQ](FAQ) | [KeyEvents](KeyEvents) | [Key Macros](Key-Macros) | [Siri](Siri) | [Shortcuts](Shortcuts) | [Automations](Automations) | [TV Volume Control](TV-Volume-Control)
