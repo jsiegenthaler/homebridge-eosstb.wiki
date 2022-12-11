@@ -26,7 +26,7 @@ As a Key Macro, this becomes
 
 However, a wait is needed after each key press to allow the screen to redraw. The following has shown to be reliable:
 
-`Escape Escape Escape MediaTopMenu wait(1000) ArrowDown wait(800) ArrowDown wait(800) ArrowDown wait(800) ArrowDown wait(800) ArrowDown wait(800) ArrowDown wait(800) ArrowDown wait(800) Enter wait(800) Enter`
+`Escape Escape Escape MediaTopMenu wait(1000) ArrowDown wait(1000) ArrowDown wait(1000) ArrowDown wait(1000) ArrowDown wait(1000) ArrowDown wait(1000) ArrowDown wait(1000) ArrowDown wait(1000) Enter wait(1000) Enter`
 
 
 Lorem ipsum, _Coming soon_
