@@ -20,15 +20,15 @@ A Key Macros needs to have these waits deliberately added to it. The default wai
 ### Example 1: Selecting the Last Played Radio Station
 Using Set-Top Box firmware 4.44 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
 
-`Home Down Down Down Down Down Down Down OK OK` which is Home, 7 x Down arrow, then 2 x OK.
+`Home Down Down Down Down Down Down Down Down OK OK` which is Home, 8 x Down arrow, then 2 x OK.
 
 As a Key Macro, this becomes
 
-`MediaTopMenu ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown Enter Enter`
+`MediaTopMenu ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown Enter Enter`
 
 However, a wait is needed after each key press to allow the screen to redraw, and it is always good to send a few Escape (Back) key presses to exit any current on-screen menu. The following has shown to be somewhat reliable:
 
-`Escape Escape Escape MediaTopMenu wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) Enter wait(3000) Enter`
+`Escape Escape Escape MediaTopMenu wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) Enter wait(3000) Enter`
 
 The set-top box seems to miss some key presses sometimes. Increasing the wait time helps.
 
