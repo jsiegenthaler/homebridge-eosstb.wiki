@@ -19,7 +19,7 @@ When using the physical remote control and watching the menu of the set-top box,
 
 A Key Macros needs to have these waits deliberately added to it. The default wait time between keys is 200ms. The wait time can be specified as any value from 0 to 20000 (0ms to 20000ms, being 0s to 20s), allowing you to set the best wait for the position within the key macro sequence.
 
-## Examples:
+## Examples
 
 ### Example 1: Selecting the Last Played Radio Station
 Using set-top box firmware 4.44 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
