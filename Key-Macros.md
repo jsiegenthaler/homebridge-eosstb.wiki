@@ -8,7 +8,7 @@ Every known key code can be used. Refer to the [KeyEvents wiki page](KeyEvents) 
 
 The default time between each key code is 200ms, but can be set to any delay period with a **wait(milliseconds)** command, example: `wait(1000)` waits for 1000ms (1 second).
 
-Key Macros are particularly useful for selecting channels on the TV where no direct selection via a channel number is possible, such as Radio channels.
+Key Macros are particularly useful for selecting channels on the set-top box where no direct selection via a channel number is possible, such as Radio channels.
 
 Note that Key Macros are sent blindly, meaning that the plugin gets no feedback from the set-top box that a previous key press was processed, and receives no status from the set-top box regarding the display of any menus. Therefore, at the beginning of every Key Macro, it makes sense to send a few `Escape` (Back) key presses to exit from any currently displayed menu.
 
