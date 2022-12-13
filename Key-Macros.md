@@ -14,9 +14,10 @@ Key Macros are particularly useful for selecting channels on the TV where no dir
 
 When using the physical remote control and watching the menu of the set-top box, a person automatically waits until the selection function is displayed or the cursor advances before pressing the next remote control key.
 
-A Key Macros needs to have these waits deliberately added to it. The default wait time between keys is 200ms. The wait time can be specified as any value from 0 to 10000 (0ms to 10000ms, being 0s to 10s), allowing you to set the best wait for the position within the key macro sequence.
+A Key Macros needs to have these waits deliberately added to it. The default wait time between keys is 200ms. The wait time can be specified as any value from 0 to 10000 (0ms to 20000ms, being 0s to 20s), allowing you to set the best wait for the position within the key macro sequence.
 
 ## Examples:
+
 ### Example 1: Selecting the Last Played Radio Station
 Using Set-Top Box firmware 4.44 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
 
@@ -26,11 +27,11 @@ As a Key Macro, this becomes
 
 `MediaTopMenu ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown Enter Enter`
 
-However, a wait is needed after each key press to allow the screen to redraw, and it is always good to send a few Escape (Back) key presses to exit any current on-screen menu. The following has shown to be somewhat reliable:
+However, a wait is needed after each key press to allow the screen to redraw, and it is always good to send a few Escape (Back) key presses to exit any current on-screen menu. The following has shown to be reliable:
 
-`Escape Escape Escape MediaTopMenu wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) ArrowDown wait(3000) Enter wait(3000) Enter`
+`Escape Escape Escape MediaTopMenu wait(3000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) Enter wait(3000) Enter`
 
-The set-top box seems to miss some key presses sometimes. Increasing the wait time helps.
+If the wait is too short, the set-top box misses some key presses. Increasing the wait time helps.
 
 
 ### Example 2: Selecting a specific Radio Station
