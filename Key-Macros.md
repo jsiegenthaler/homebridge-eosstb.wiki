@@ -10,11 +10,14 @@ The default time between each key code is 200ms, but can be set to any delay per
 
 Key Macros are particularly useful for selecting channels on the TV where no direct selection via a channel number is possible, such as Radio channels.
 
+Note that Key Macros are sent blindly, meaning that the plugin gets no feedback from the set-top box that a previous key press was processed, and receives no status from the set-top box regarding the display of any menus. Therefore, at the beginning of every Key Macro, it makes sense to send a few `Escape` (Back) key presses to exit from any currently displayed menu.
+
+
 ## Wait
 
 When using the physical remote control and watching the menu of the set-top box, a person automatically waits until the selection function is displayed or the cursor advances before pressing the next remote control key.
 
-A Key Macros needs to have these waits deliberately added to it. The default wait time between keys is 200ms. The wait time can be specified as any value from 0 to 10000 (0ms to 20000ms, being 0s to 20s), allowing you to set the best wait for the position within the key macro sequence.
+A Key Macros needs to have these waits deliberately added to it. The default wait time between keys is 200ms. The wait time can be specified as any value from 0 to 20000 (0ms to 20000ms, being 0s to 20s), allowing you to set the best wait for the position within the key macro sequence.
 
 ## Examples:
 
@@ -27,7 +30,7 @@ As a Key Macro, this becomes
 
 `MediaTopMenu ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown Enter Enter`
 
-However, a wait is needed after each key press to allow the screen to redraw, and it is always good to send a few Escape (Back) key presses to exit any current on-screen menu. The following has shown to be reliable:
+However, a wait is needed after each key press to allow the screen to redraw, and it is always good to send a few `Escape` (Back) key presses to exit any current on-screen menu. The following has shown to be reliable:
 
 `Escape Escape Escape MediaTopMenu wait(3000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) Enter wait(3000) Enter`
 
