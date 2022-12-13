@@ -19,7 +19,7 @@ A Key Macros needs to have these waits deliberately added to it. The default wai
 ## Examples:
 
 ### Example 1: Selecting the Last Played Radio Station
-Using Set-Top Box firmware 4.44 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
+Using set-top box firmware 4.44 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
 
 `Home Down Down Down Down Down Down Down Down OK OK` which is Home, 8 x Down arrow, then 2 x OK.
 
