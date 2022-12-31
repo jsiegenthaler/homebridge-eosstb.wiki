@@ -22,9 +22,23 @@ A Key Macro needs to have these waits deliberately added to it. The default wait
 Syntax: `wait(ms)`
 
 
+## Wait For Ready
+
+The set-top box always starts up in TV mode, with the last used TV channel selected, every when the last used mode was radio. To start the set-top box on a radio channel, the user must turn on the box, wait for it to become ready, and then navigate the menu to select the radio station. The boot up sequence takes a few seconds. For a key macro to turn on the box and navigate to a radio station, the key macro must also wait until the box is ready to accept commands.
+
+The waitForReady command provides for this capability. If the box is already running, no wait occurs. If the box is still booting up, the plugin will wait until the box reports it is ready before issuing the next key command.
+
+Syntax: `waitForReady`
+
+## Key Codes
+
+Every known key code can be used. Refer to the [KeyEvents wiki page](KeyEvents) for all known key codes.
+
+
+
 ## Examples
 
-### Example 1: Selecting the Last Played Radio Station
+### Example 1: Selecting the Last Played Radio Station (Firmware v4.44)
 Using set-top box firmware 4.44 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
 
 `Home Down Down Down Down Down Down Down Down OK OK` which is Home, 8 x Down arrow, then 2 x OK.
