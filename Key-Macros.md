@@ -53,6 +53,21 @@ Every known key code can be used. Refer to the [KeyEvents wiki page](KeyEvents) 
 
 ## Examples
 
+### Example 1: Selecting the Last Played Radio Station (Set-top box Firmware v4.45)
+
+Using set-top box firmware 4.45 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
+
+`Guide Home Right Right OK OK`.
+
+As a Key Macro, adding a few Escapes at the start and an appropriate wait between each key, this becomes
+
+`wait(ready) Escape Escape Escape Guide wait(3000) MediaTopMenu wait(3000) ArrowRight wait(3000) ArrowRight wait(3000) Enter wait(3000) Enter`
+
+* The `wait(ready)` command waits for the set-top box to become ready, e.g.: after turning on. This is needed if storing the Last Played Radio as a scene.
+* The `Escape` key presses exit any current on-screen menu
+* The `wait(3000)` commands allow the screen to redraw before issuing the next command
+
+
 ### Example 1: Selecting the Last Played Radio Station (Set-top box Firmware v4.44)
 
 Using set-top box firmware 4.44 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
@@ -75,5 +90,5 @@ If you wish to use the Last Played Radio key macro in a scene, you must add a `w
 
 
 
-### Example 2: Selecting a specific Radio Station
+### Example 3: Selecting a specific Radio Station
 Lorem ipsum, _Coming soon_
