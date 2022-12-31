@@ -32,9 +32,9 @@ Syntax:
 
 ### Wait For Ready
 
-Waits for the set-top box to become ready to accept remote control key commands. This is needed directly after a power-on event, as the set-top box takes some seconds to boot up.
+Waits for the set-top box to become ready to accept remote control key commands. This is needed directly after a power-on event, as the set-top box takes some seconds to boot up. 
 
-If the box is already running, no wait occurs. If the box is still booting up, the plugin will wait until the box reports it is ready before issuing the next key command. If the box never reports it is ready, the wait command waits for a maximum of 30 seconds.
+If the box is already running, no wait occurs. If the box is still booting up, the plugin will wait until the box reports it is ready (current media state is no longer STOP) before issuing the next key command. If the box never reports it is ready, the wait command waits for a maximum of 30 seconds.
 
 Syntax: 
 
