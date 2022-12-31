@@ -17,18 +17,31 @@ Note that Key Macros are sent blindly, meaning that the plugin gets no feedback 
 
 When using the physical remote control and watching the menu of the set-top box, a person automatically waits until the selection function is displayed or the cursor advances before pressing the next remote control key.
 
-A Key Macro needs to have these waits deliberately added to it. The default wait time between keys is 200ms. The wait time can be specified as any value from 0 to 20000 (0ms to 20000ms, being 0s to 20s), allowing you to set the best wait for the position within the key macro sequence.
+In a key macro, the wait between keys must be specifically instructed, and the `wait()` command is provided for this purpose.
+The wait command can accept different parameters: a numeric time in milliseconds, to wait for the specified time, or a keyword 'ready', which waits for the set-top box to be ready.
 
-Syntax: `wait(ms)`
+### Wait for Time
 
+Waits for the specified time in milliseconds. Defaults to 200ms if no time is provided. The wait time can be specified as any value from 0 to 20000 (0ms to 20000ms, being 0s to 20s), allowing you to set the best wait for the position within the key macro sequence.
 
-## Wait For Ready
+Syntax: 
 
-The set-top box always starts up in TV mode, with the last used TV channel selected, every when the last used mode was radio. To start the set-top box on a radio channel, the user must turn on the box, wait for it to become ready, and then navigate the menu to select the radio station. The boot up sequence takes a few seconds. For a key macro to turn on the box and navigate to a radio station, the key macro must also wait until the box is ready to accept commands.
+`wait()` waits for 200 milliseconds (default wait time)
 
-The waitForReady command provides for this capability. If the box is already running, no wait occurs. If the box is still booting up, the plugin will wait until the box reports it is ready before issuing the next key command.
+`wait(n)` waits for n milliseconds, e.g. wait(50), wait(500), wait(1000), etc.
 
-Syntax: `waitForReady`
+### Wait For Ready
+
+Waits for the set-top box to become ready to accept remote control key commands. This is needed directly after a power-on event, as the set-top box takes some seconds to boot up.
+
+Note that the set-top box always starts up in TV mode, with the last used TV channel selected, every when the last used mode was radio. To start the set-top box on a radio channel, the user must turn on the box, wait for it to become ready, and then navigate the menu to select the radio station. The boot up sequence takes a few seconds. For a key macro to turn on the box and navigate to a radio station, the key macro must also wait until the box is ready to accept commands.
+
+The `wait(ready)` command provides for this capability. If the box is already running, no wait occurs. If the box is still booting up, the plugin will wait until the box reports it is ready before issuing the next key command. If the box never reports it is ready, the wait command waits for a maximum of 30 seconds.
+
+Syntax: 
+
+`wait(ready)` to wait until the set-top box is ready, or maximum 30 seconds
+
 
 ## Key Codes
 
@@ -38,7 +51,7 @@ Every known key code can be used. Refer to the [KeyEvents wiki page](KeyEvents) 
 
 ## Examples
 
-### Example 1: Selecting the Last Played Radio Station (Firmware v4.44)
+### Example 1: Selecting the Last Played Radio Station (Set-top box Firmware v4.44)
 Using set-top box firmware 4.44 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
 
 `Home Down Down Down Down Down Down Down Down OK OK` which is Home, 8 x Down arrow, then 2 x OK.
