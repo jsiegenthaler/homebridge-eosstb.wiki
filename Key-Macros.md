@@ -51,23 +51,19 @@ The set-top box always starts up in TV mode, with the last used TV channel selec
 
 Using set-top box firmware 4.45 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
 
-Firmware v4.45 (with Radio button visible in TV guide)
-
+Firmware v4.45 (with Radio button visible in TV guide): 
 `Guide Home Right Right OK OK`.
 
-Firmware v4.44 (without Radio button visible in TV guide)
-
+Firmware v4.44 (without Radio button visible in TV guide): 
 `Home Down Down Down Down Down Down Down Down OK OK`
 
 
 As a Key Macro, adding a few Escapes at the start and an appropriate wait between each key, this becomes
 
-Firmware v4.45 (with Radio button visible in TV guide)
+Firmware v4.45 (with Radio button visible in TV guide): 
+`Escape Escape Escape Guide wait(2000) MediaTopMenu ArrowRight ArrowRight Enter wait(1500) Enter`
 
-`Escape Escape Escape Guide wait(1500) MediaTopMenu ArrowRight ArrowRight Enter wait(1500) Enter`
-
-Firmware v4.44 (without Radio button visible in TV guide)
-
+Firmware v4.44 (without Radio button visible in TV guide): 
 `Escape Escape Escape MediaTopMenu wait(3000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) Enter wait(1500) Enter`
 
 * The `Escape` key presses exit any current on-screen menu
