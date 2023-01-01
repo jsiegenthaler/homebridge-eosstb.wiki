@@ -12,6 +12,8 @@ Key Macros are particularly useful for selecting channels on the set-top box whe
 
 Note that Key Macros are sent blindly, meaning that the plugin gets no feedback from the set-top box that a previous key press was processed, and receives no status from the set-top box regarding the display of any menus. Therefore, at the beginning of every Key Macro, it is useful to send a few `Escape` (Back) key presses to exit from any currently displayed menu, as well as waiting between each key command.
 
+The plugin will wait for the box to be ready before sending any key commands. The set-top box ready state occurs when the current media state changes from STOP to PLAY, shortly after boot up.
+
 
 ## Waiting between Key Commands
 
@@ -30,19 +32,7 @@ Syntax:
 
 `wait(n)` waits for n milliseconds, e.g. wait(50), wait(500), wait(1000), etc.
 
-### Wait For Ready
 
-Waits for the set-top box to become ready to accept remote control key commands. This is needed directly after a power-on event, as the set-top box takes some seconds to boot up. 
-
-If the box is already running, no wait occurs. If the box is still booting up, the plugin will wait until the box reports it is ready (current media state is no longer STOP) before issuing the next key command. If the box never reports it is ready, the wait command waits for a maximum of 30 seconds.
-
-Syntax: 
-
-`wait(ready)` to wait until the set-top box is ready, or maximum 30 seconds
-
-Special Note:
-
-The set-top box always starts up in TV mode, with the last used TV channel selected, every when the last used mode was radio. To start the set-top box on a radio channel, the user must turn on the box, wait for it to become ready, and then navigate the menu to select the radio station. For a key macro to turn on the box and navigate to a radio station, the key macro must also wait until the box is ready to accept commands. For this reason, it is good to use a `wait(ready)` command as the first command in any key macro.
 
 
 ## Key Codes
@@ -50,43 +40,38 @@ The set-top box always starts up in TV mode, with the last used TV channel selec
 Every known key code can be used. Refer to the [KeyEvents wiki page](KeyEvents) for all known key codes.
 
 
+## Default Start Up Mode and Channel
+The set-top box always starts up in TV mode, with the last used TV channel selected, every when the last used mode was radio. To start the set-top box on a radio channel, the user must turn on the box, wait for it to become ready, and then navigate the menu to select the radio station. For a key macro to turn on the box and navigate to a radio station, the key macro will automatically wait until the box is ready before sending the key macro commands.
+
+
 
 ## Examples
 
-### Example 1: Selecting the Last Played Radio Station (Set-top box Firmware v4.45)
+### Example 1: Selecting the Last Played Radio Station (From set-top box Firmware v4.45)
 
 Using set-top box firmware 4.45 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
 
+Firmware v4.45 (with Radio button visible in TV guide)
+
 `Guide Home Right Right OK OK`.
+
+Firmware v4.44 (without Radio button visible in TV guide)
+
+`Home Down Down Down Down Down Down Down Down OK OK`
+
 
 As a Key Macro, adding a few Escapes at the start and an appropriate wait between each key, this becomes
 
-`wait(ready) Escape Escape Escape Guide wait(3000) MediaTopMenu wait(3000) ArrowRight wait(3000) ArrowRight wait(3000) Enter wait(3000) Enter`
+Firmware v4.45 (with Radio button visible in TV guide)
 
-* The `wait(ready)` command waits for the set-top box to become ready, e.g.: after turning on. This is needed if storing the Last Played Radio as a scene.
+`Escape Escape Escape Guide wait(1500) MediaTopMenu ArrowRight ArrowRight Enter wait(1500) Enter`
+
+Firmware v4.44 (without Radio button visible in TV guide)
+
+`Escape Escape Escape MediaTopMenu wait(3000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) Enter wait(1500) Enter`
+
 * The `Escape` key presses exit any current on-screen menu
 * The `wait(3000)` commands allow the screen to redraw before issuing the next command
-
-
-### Example 1: Selecting the Last Played Radio Station (Set-top box Firmware v4.44)
-
-Using set-top box firmware 4.44 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
-
-`Home Down Down Down Down Down Down Down Down OK OK` which is Home, 8 x Down arrow, then 2 x OK.
-
-As a Key Macro, this becomes
-
-`MediaTopMenu ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown ArrowDown Enter Enter`
-
-However, a wait is needed after each key press to allow the screen to redraw, and it is always good to send a few `Escape` key presses to exit any current on-screen menu. The following has shown to be reliable:
-
-`Escape Escape Escape MediaTopMenu wait(3000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) Enter wait(3000) Enter`
-
-If the wait is too short, the set-top box misses some key presses. Increasing the wait time helps.
-
-If you wish to use the Last Played Radio key macro in a scene, you must add a `wait(ready)` command at the start:
-
-`wait(ready) Escape Escape Escape MediaTopMenu wait(3000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) Enter wait(3000) Enter`
 
 
 
