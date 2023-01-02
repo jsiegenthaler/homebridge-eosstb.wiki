@@ -67,11 +67,8 @@ The last played radio station is always the default selected radio station in th
 `Guide Home Right Right OK OK`.
 
 Adding a few Escapes at the start and an appropriate wait between each key, this becomes the following key macro:
+
 `Escape Escape Escape Escape Escape wait(500) Guide wait(2500) MediaTopMenu ArrowRight ArrowRight Enter wait(2000) Enter`
-
-* Firmware v4.44 and earlier (without Radio button visible in TV guide): 
-`Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(2500) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) Enter wait(2000) Enter`
-
 
 
 ### Example 2: Selecting the Last Played Radio Station via the Menu (Radio must be visible as App in the Menu)
