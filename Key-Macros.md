@@ -71,13 +71,15 @@ Adding a few Escapes at the start and an appropriate wait between each key, this
 `Escape Escape Escape Escape Escape wait(500) Guide wait(2500) MediaTopMenu ArrowRight ArrowRight Enter wait(2000) Enter`
 
 
-### Example 2: Selecting the Last Played Radio Station via the Menu (Radio must be visible as App in the Menu)
+### Example 2: Selecting the Last Played Radio Station via the Menu (Radio must be available as an App)
 
-You can access the radio channel list using the menu:
+You can access the radio channel list using the App menu:
+
 `Home Right Right OK Down OK OK`.
 
 As a key macro:
-`Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(1000) ArrowRight ArrowRight Enter wait(2000) ArrowDown Enter wait(2000) Enter`
+
+`Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(1000) ArrowRight ArrowRight Enter wait(1000) ArrowDown wait(1500) Enter wait(2000) Enter`
 
 
 
@@ -87,9 +89,11 @@ If you wish to select different radio stations reliably, then you need to select
 When navigating the radio channel list, you need to allow enough time for the channel list to be redrawn on the screen, especially when scrolling past the currently displayed on-screen channels.
 
 Selecting the radio station in the first position on the 3rd row of the radio channel list:
+
 `Home Down Down Down Down Down Down Down Down OK Down Down Down OK`
 
 As a key macro:
+
 `Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(1000) ArrowRight ArrowRight Enter wait(2000) ArrowDown Enter wait(2000) Enter`
 
 
