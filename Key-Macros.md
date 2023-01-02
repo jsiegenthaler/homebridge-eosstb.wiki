@@ -57,11 +57,12 @@ Please note the following in the examples below:
 * The multiple `Escape` keys exit any current on-screen menu, to ensure the macro starts from a known state
 * The `wait()` commands (e.g. wait(2000)) allow the screen to redraw before issuing the next command
 
+The examples shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
+
+
 ### Example 1: Selecting the Last Played Radio Station via the Guide (Firmware 4.45 or later)
 
 The last played radio station is always the default selected radio station in the radio channel list. If you only listen to one radio station all the time, then using Last Played Radio will be enough to select it reliably.
-
-The example shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
 
 * Firmware v4.45 and later (with Radio button visible in TV guide): 
 `Guide Home Right Right OK OK`.
@@ -89,7 +90,6 @@ The example shown below was prepared using set-top box firmware 4.45 on Sunrise 
 `Home Right Right OK Down OK OK`.
 
 As a key macro:
-
 `Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(1000) ArrowRight ArrowRight Enter wait(2000) ArrowDown Enter wait(2000) Enter`
 
 
@@ -99,11 +99,10 @@ As a key macro:
 If you wish to select different radio stations reliably, then you need to select them from their position in the radio channel list. 
 When navigating the radio channel list, you need to allow enough time for the channel list to be redrawn on the screen, especially when scrolling past the currently displayed on-screen channels.
 
-The example shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
-
-Selecting radio SRF3 in the first position on the 3rd row of the radio channel list:
+Selecting the radio station in the first position on the 3rd row of the radio channel list:
 `Home Down Down Down Down Down Down Down Down OK Down Down Down OK`
 
-Adding a few Escapes at the start and an appropriate wait between each key, this becomes the following key macro:
-`Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(2500) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) Enter wait(2000) Enter`
+As a key macro:
+`Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(1000) ArrowRight ArrowRight Enter wait(2000) ArrowDown Enter wait(2000) Enter`
+
 
