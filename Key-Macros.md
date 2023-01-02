@@ -83,7 +83,7 @@ Notes:
 ### Example 3: Selecting a specific Radio Station
 
 If you wish to select different radio stations reliably, then you need to select them from their position in the radio channel list. 
-When navigating the channel list, you need to allow enough time for the channel list to be redrawn on the screen, especially when scrolling past the currently displayed on-screen channels.
+When navigating the radio channel list, you need to allow enough time for the channel list to be redrawn on the screen, especially when scrolling past the currently displayed on-screen channels.
 
 The example shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
 
