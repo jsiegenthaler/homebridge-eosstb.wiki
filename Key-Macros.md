@@ -87,7 +87,7 @@ When navigating the channel list, you need to allow enough time for the channel 
 
 The example shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
 
-Selecting first channel in 3rd row of radio channel list:
+Selecting radio SRF3 in the first position on the 3rd row of the radio channel list:
 `Home Down Down Down Down Down Down Down Down OK Down Down Down OK`
 
 Adding a few Escapes at the start and an appropriate wait between each key, this becomes the following key macro:
