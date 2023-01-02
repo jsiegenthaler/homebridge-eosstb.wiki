@@ -12,7 +12,7 @@ Key Macros are particularly useful for selecting channels on the set-top box whe
 
 Note that Key Macros are sent blindly, meaning that the plugin gets no feedback from the set-top box that a previous key press was processed, and receives no status from the set-top box regarding the display of any menus. Therefore, at the beginning of every Key Macro, it is useful to send a few `Escape` (Back) key presses to exit from any currently displayed menu, as well as waiting between each key command.
 
-The plugin will wait for the box to be ready before sending any key commands. The set-top box ready state occurs when the current media state changes from STOP to PLAY, shortly after boot up.
+If the box is turned on as the result of a key macro, the plugin will wait for the box to boot up and be ready before sending the key commands. The set-top box ready state occurs when the current media state changes from STOP to PLAY, a few seconds after boot up.
 
 
 ## Waiting between Key Commands
