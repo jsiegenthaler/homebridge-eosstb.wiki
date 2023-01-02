@@ -18,9 +18,8 @@ Note that Key Macros are sent blindly, meaning that the plugin gets no feedback 
 When using the physical remote control and watching the menu of the set-top box, a person automatically waits until the selection function is displayed or the cursor advances before pressing the next remote control key.
 
 In a key macro, the wait between keys must be specifically instructed, and the `wait()` command is provided for this purpose.
-The wait command can accept different parameters: a numeric time in milliseconds, to wait for the specified time, or a keyword 'ready', which waits for the set-top box to be ready.
 
-### Wait for Time
+### wait() Command
 
 Waits for the specified time in milliseconds. Defaults to 200ms if no time is provided. The wait time can be specified as any value from 0 to 20000 (0ms to 20000ms, being 0s to 20s), allowing you to set the best wait for the position within the key macro sequence.
 
@@ -35,7 +34,7 @@ Syntax:
 
 ## Key Codes
 
-Every known key code can be used. Refer to the [KeyEvents wiki page](KeyEvents) for all known key codes.
+Every known key code (also known as key events) can be used. Refer to the [KeyEvents wiki page](KeyEvents) for all known key codes.
 
 
 ## Default Start Up Mode and Channel
@@ -44,8 +43,10 @@ The set-top box always starts up in TV mode, with the last used TV channel selec
 
 ## Boot Up from a Key Macro
 
+### Wait for Ready
 If the set-top box is turned on as the result of a key macro, the plugin will wait for the set-top box to boot up and be ready before sending the key commands. The set-top box ready state occurs when the current media state changes from STOP to PLAY, a few seconds after boot up.
 
+### Skipping Unnecessary Keys
 After a boot up, the set-top box will always play the last used TV channel. Any Escape or wait commands at the start of the key macro (which are used to escape out of any currently displayed menu) are thus not needed, and the plugin automatically skips these keys. This improves the performance of the key macro by avoiding sending of unnecessary keys.
 
 
