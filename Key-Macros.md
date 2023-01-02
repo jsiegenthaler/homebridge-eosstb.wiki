@@ -60,7 +60,7 @@ Please note the following in the examples below:
 The examples shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
 
 
-### Example 1: Selecting the Last Played Radio Station via the Guide (Firmware 4.45 or later)
+### Example 1: Selecting the Last Played Radio Station via the Guide (Set-top Box Firmware 4.45 or later)
 
 The last played radio station is always the default selected radio station in the radio channel list. If you only listen to one radio station all the time, then using Last Played Radio will be enough to select it reliably.
 
