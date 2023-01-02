@@ -12,8 +12,6 @@ Key Macros are particularly useful for selecting channels on the set-top box whe
 
 Note that Key Macros are sent blindly, meaning that the plugin gets no feedback from the set-top box that a previous key press was processed, and receives no status from the set-top box regarding the display of any menus. Therefore, at the beginning of every Key Macro, it is useful to send a few `Escape` (Back) key presses to exit from any currently displayed menu, as well as waiting between each key command.
 
-If the box is turned on as the result of a key macro, the plugin will wait for the box to boot up and be ready before sending the key commands. The set-top box ready state occurs when the current media state changes from STOP to PLAY, a few seconds after boot up.
-
 
 ## Waiting between Key Commands
 
@@ -44,8 +42,14 @@ Every known key code can be used. Refer to the [KeyEvents wiki page](KeyEvents) 
 The set-top box always starts up in TV mode, with the last used TV channel selected, every when the last used mode was radio. To start the set-top box on a radio channel, the user must turn on the box, wait for it to become ready, and then navigate the menu to select the radio station. For a key macro to turn on the box and navigate to a radio station, the key macro will automatically wait until the box is ready before sending the key macro commands.
 
 
+## Boot Up from a Key Macro
 
-## Examples
+If the set-top box is turned on as the result of a key macro, the plugin will wait for the set-top box to boot up and be ready before sending the key commands. The set-top box ready state occurs when the current media state changes from STOP to PLAY, a few seconds after boot up.
+
+After a boot up, the set-top box will always play the last used TV channel. Any Escape or wait commands at the start of the key macro (which are used to escape out of any currently displayed menu) are thus not needed, and the plugin automatically skips these keys. This improves the performance of the key macro by avoiding sending of unnecessary keys.
+
+
+## Key Macro Examples
 
 ### Example 1: Selecting the Last Played Radio Station (From set-top box Firmware v4.45)
 
