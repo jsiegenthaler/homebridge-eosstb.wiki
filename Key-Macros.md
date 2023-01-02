@@ -52,12 +52,12 @@ After a boot up, the set-top box will always play the last used TV channel. Any 
 
 ## Key Macro Examples
 
+The examples shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
+
 Please note the following in the examples below:
 
 * The multiple `Escape` keys exit any current on-screen menu, to ensure the macro starts from a known state
 * The `wait()` commands (e.g. wait(2000)) allow the screen to redraw before issuing the next command
-
-The examples shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
 
 
 ### Example 1: Selecting the Last Played Radio Station via the Guide (Set-top Box Firmware 4.45 or later)
