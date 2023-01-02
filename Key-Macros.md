@@ -54,7 +54,9 @@ After a boot up, the set-top box will always play the last used TV channel. Any 
 
 ### Example 1: Selecting the Last Played Radio Station (From set-top box Firmware v4.45)
 
-Using set-top box firmware 4.45 on Sunrise TV in Switzerland, the remote control key sequence for selecting the last played radio station is as follows (other countries may be different):
+The last played radio station is always the default selected radio station in the channel list. If you only listen to one radio station all the time, then using Last Played Radio will be enough to select it reliably.
+
+The example shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
 
 Firmware v4.45 (with Radio button visible in TV guide): 
 `Guide Home Right Right OK OK`.
@@ -66,10 +68,10 @@ Firmware v4.44 (without Radio button visible in TV guide):
 As a Key Macro, adding a few Escapes at the start and an appropriate wait between each key, this becomes
 
 Firmware v4.45 (with Radio button visible in TV guide): 
-`Escape Escape Escape Guide wait(2000) MediaTopMenu ArrowRight ArrowRight Enter wait(1500) Enter`
+`Escape Escape Escape Escape Escape wait(500) Guide wait(2500) MediaTopMenu ArrowRight ArrowRight Enter wait(2000) Enter`
 
 Firmware v4.44 (without Radio button visible in TV guide): 
-`Escape Escape Escape MediaTopMenu wait(3000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) ArrowDown wait(5000) Enter wait(1500) Enter`
+`Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(2500) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) Enter wait(2000) Enter`
 
 * The `Escape` key presses exit any current on-screen menu
 * The `wait(3000)` commands allow the screen to redraw before issuing the next command
