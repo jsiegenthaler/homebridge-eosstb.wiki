@@ -64,16 +64,9 @@ Please note the following in the examples below:
 
 The last played radio station is always the default selected radio station in the radio channel list. If you only listen to one radio station all the time, then using Last Played Radio will be enough to select it reliably.
 
-* Firmware v4.45 and later (with Radio button visible in TV guide): 
 `Guide Home Right Right OK OK`.
 
-* Firmware v4.44 and earlier (without Radio button visible in TV guide): 
-`Home Down Down Down Down Down Down Down Down OK OK`
-
-
 Adding a few Escapes at the start and an appropriate wait between each key, this becomes the following key macro:
-
-* Firmware v4.45 and later (with Radio button visible in TV guide): 
 `Escape Escape Escape Escape Escape wait(500) Guide wait(2500) MediaTopMenu ArrowRight ArrowRight Enter wait(2000) Enter`
 
 * Firmware v4.44 and earlier (without Radio button visible in TV guide): 
@@ -81,12 +74,9 @@ Adding a few Escapes at the start and an appropriate wait between each key, this
 
 
 
-### Example 2: Selecting the Last Played Radio Station via the Menu (Radio must be visible as App in the menu)
+### Example 2: Selecting the Last Played Radio Station via the Menu (Radio must be visible as App in the Menu)
 
-You can also access the radio channel list using the menu.
-
-The example shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
-
+You can access the radio channel list using the menu:
 `Home Right Right OK Down OK OK`.
 
 As a key macro:
