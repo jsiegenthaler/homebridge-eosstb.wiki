@@ -52,9 +52,9 @@ After a boot up, the set-top box will always play the last used TV channel. Any 
 
 ## Key Macro Examples
 
-### Example 1: Selecting the Last Played Radio Station (From set-top box Firmware v4.45)
+### Example 1: Selecting the Last Played Radio Station
 
-The last played radio station is always the default selected radio station in the channel list. If you only listen to one radio station all the time, then using Last Played Radio will be enough to select it reliably.
+The last played radio station is always the default selected radio station in the radio channel list. If you only listen to one radio station all the time, then using Last Played Radio will be enough to select it reliably.
 
 The example shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
 
@@ -81,4 +81,15 @@ Notes:
 
 
 ### Example 3: Selecting a specific Radio Station
-Lorem ipsum, _Coming soon_
+
+If you wish to select different radio stations reliably, then you need to select them from their position in the radio channel list. 
+When navigating the channel list, you need to allow enough time for the channel list to be redrawn on the screen, especially when scrolling past the currently displayed on-screen channels.
+
+The example shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
+
+Selecting first channel in 3rd row of radio channel list:
+`Home Down Down Down Down Down Down Down Down OK Down Down Down OK`
+
+Adding a few Escapes at the start and an appropriate wait between each key, this becomes the following key macro:
+`Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(2500) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) Enter wait(2000) Enter`
+
