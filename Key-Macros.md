@@ -58,19 +58,19 @@ The last played radio station is always the default selected radio station in th
 
 The example shown below was prepared using set-top box firmware 4.45 on Sunrise TV in Switzerland. The exact keys required may be different for your firmware version in your country, please check on your set-top box. 
 
-Firmware v4.45 (with Radio button visible in TV guide): 
+* Firmware v4.45 and later (with Radio button visible in TV guide): 
 `Guide Home Right Right OK OK`.
 
-Firmware v4.44 (without Radio button visible in TV guide): 
+* Firmware v4.44 and earlier (without Radio button visible in TV guide): 
 `Home Down Down Down Down Down Down Down Down OK OK`
 
 
 As a Key Macro, adding a few Escapes at the start and an appropriate wait between each key, this becomes
 
-Firmware v4.45 (with Radio button visible in TV guide): 
+* Firmware v4.45 and later (with Radio button visible in TV guide): 
 `Escape Escape Escape Escape Escape wait(500) Guide wait(2500) MediaTopMenu ArrowRight ArrowRight Enter wait(2000) Enter`
 
-Firmware v4.44 (without Radio button visible in TV guide): 
+* Firmware v4.44 and earlier (without Radio button visible in TV guide): 
 `Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(2500) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) Enter wait(2000) Enter`
 
 * The `Escape` key presses exit any current on-screen menu
