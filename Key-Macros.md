@@ -65,7 +65,7 @@ The example shown below was prepared using set-top box firmware 4.45 on Sunrise 
 `Home Down Down Down Down Down Down Down Down OK OK`
 
 
-As a Key Macro, adding a few Escapes at the start and an appropriate wait between each key, this becomes
+Adding a few Escapes at the start and an appropriate wait between each key, this becomes the following key macro:
 
 * Firmware v4.45 and later (with Radio button visible in TV guide): 
 `Escape Escape Escape Escape Escape wait(500) Guide wait(2500) MediaTopMenu ArrowRight ArrowRight Enter wait(2000) Enter`
@@ -73,7 +73,9 @@ As a Key Macro, adding a few Escapes at the start and an appropriate wait betwee
 * Firmware v4.44 and earlier (without Radio button visible in TV guide): 
 `Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(2500) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) ArrowDown wait(2000) Enter wait(2000) Enter`
 
-* The `Escape` key presses exit any current on-screen menu
+Notes:
+
+* The multiple `Escape` keys exit any current on-screen menu
 * The `wait(3000)` commands allow the screen to redraw before issuing the next command
 
 
