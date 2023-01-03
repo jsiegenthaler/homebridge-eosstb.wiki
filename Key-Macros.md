@@ -1,6 +1,6 @@
 **NOTE:** Key Macros are available as of EOSSTB plugin version v2.1.0.
 
-# CURRENTLY UNDER DEVELOPMENT
+## Description
 
 A Key Macro is a sequence of remote control key presses that can be used to control any function of the set-top box in a similar way to controlling it with the set-top box physical remote control.
 
