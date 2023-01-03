@@ -76,9 +76,9 @@ The last played radio station is always the default selected radio station in th
 
 `Guide Home Right Right OK OK`.
 
-Adding a few Escapes at the start and an appropriate wait between each key, this becomes the following key macro:
+As a key macro:
 
-`Escape Escape Escape Escape Escape wait(500) Guide wait(2500) MediaTopMenu ArrowRight ArrowRight Enter wait(2000) Enter`
+`TV Guide wait(2500) MediaTopMenu ArrowRight ArrowRight Enter wait(2500) Enter`
 
 
 ### Example 2: Selecting the Last Played Radio Station via the Menu (Radio must be available as an App)
@@ -98,12 +98,12 @@ As a key macro:
 If you wish to select different radio stations reliably, then you need to select them from their position in the radio channel list. 
 When navigating the radio channel list, you need to allow enough time for the channel list to be redrawn on the screen, especially when scrolling past the currently displayed on-screen channels.
 
-Selecting the radio station in the first position on the 3rd row of the radio channel list:
+Selecting the radio station in the first position on the 3rd row of the radio channel list, from the APPS menu:
 
-`Home Down Down Down Down Down Down Down Down OK Down Down Down OK`
+`Home Right Right OK Down OK Down Down Down OK`
 
 As a key macro:
 
-`Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(1000) ArrowRight ArrowRight Enter wait(2000) ArrowDown Enter wait(2000) Enter`
+`TV MediaTopMenu wait(1000) ArrowRight ArrowRight Enter wait(3000) ArrowDown Enter wait(3000) ArrowDown wait(800) ArrowDown wait(1000) ArrowDown wait(1000) Enter`
 
 
