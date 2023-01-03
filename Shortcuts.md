@@ -44,8 +44,8 @@ Due to Apple HomeKit restrictions, all custom characteristics appear with the na
 
 This plugin contains the following custom characteristics: 
 
-* **[Current Channel Id](#current-channel-id-custom)**, which contains the current channel id. From v2.0.5
-* **[Current Channel Name](#current-channel-name-custom)**, which contains the current channel name, as shown on the TV. From v2.0.5
+* **[Current Channel Id](#current-channel-id-custom)**, which contains the current channel id. From v2.1.0
+* **[Current Channel Name](#current-channel-name-custom)**, which contains the current channel name, as shown on the TV. From v2.1.0
 
 #### In Use
 The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on, or when it is turned off and is still recording to the local hard drive (if fitted). Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/InUse
