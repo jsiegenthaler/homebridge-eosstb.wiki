@@ -19,7 +19,7 @@ Note also that the set-top box only provides status of the current TV channel, b
 
 When using the physical remote control and watching the menu of the set-top box, a person automatically waits until the selection function is displayed or the cursor advances before pressing the next remote control key.
 
-In a key macro, the wait between keys must be specifically instructed, and the `wait()` command is provided for this purpose.
+In a key macro, the wait between keys can be specifically instructed, and the `wait()` command is provided for this purpose. If no wait is provided, a default of 200ms is used between keys.
 
 ### wait() Command
 
