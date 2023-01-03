@@ -42,6 +42,11 @@ Every known key code (also known as key events) can be used. Refer to the [KeyEv
 ## Default Start Up Mode and Channel
 The set-top box always starts up in TV mode, with the last used TV channel selected, every when the last used mode was radio. To start the set-top box on a radio channel, the user must turn on the box, wait for it to become ready, and then navigate the menu to select the radio station. For a key macro to turn on the box and navigate to a radio station, the key macro will automatically wait until the box is ready before sending the key macro commands.
 
+## Resetting the Set-Top Box to a known State
+When executing a key macro blindly, you need to know what state the set-top box is in. The best way to do this is to always reset it to a known state. There are two ways of doing this:
+1. Send the Escape key multiple times, the quantity will depend on how deep into a menu the set-top box current is.
+2. Send the TV button, which resets the set-top box into TV state. As this is a single key, this is the preferred method.
+
 
 ## Boot Up from a Key Macro
 
@@ -58,6 +63,7 @@ The examples shown below was prepared using set-top box firmware 4.45 on Sunrise
 
 Notes and tips for the following examples below:
 
+* The `TV` key will reset the box to a known state: the last selected Tv channel. This ensures the macro starts from a known state
 * The multiple `Escape` keys exit any current on-screen menu, to ensure the macro starts from a known state
 * The `wait()` commands (e.g. wait(2000)) allow the screen to redraw before issuing the next command
 * Experiment first with long wait commands of 3000 ms, and then reduce them until you find the shortest wait time for reliable operation
@@ -83,7 +89,7 @@ You can access the radio channel list using the App menu:
 
 As a key macro:
 
-`Escape Escape Escape Escape Escape wait(500) MediaTopMenu wait(1000) ArrowRight ArrowRight Enter wait(1000) ArrowDown wait(1500) Enter wait(2000) Enter`
+`TV MediaTopMenu wait(1000) ArrowRight ArrowRight Enter wait(1000) ArrowDown wait(1500) Enter wait(2000) Enter`
 
 
 
