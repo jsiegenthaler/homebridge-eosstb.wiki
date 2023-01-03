@@ -2,13 +2,15 @@
 
 ## Description
 
-A Key Macro is a sequence of remote control key presses that can be used to control any function of the set-top box in a similar way to controlling it with the set-top box physical remote control.
+A Key macro is a sequence of remote control key presses that can be used to control any function of the set-top box in a similar way to controlling it with the set-top box physical remote control.
 
-Every known key code can be used. Refer to the [KeyEvents wiki page](KeyEvents) for all known key codes.
+Key macros are loaded as a channel in the channel list, and occupy the positions at the end of the channel list. If more key macros exist than channels, no channels will be loaded. ensure you have maxChannels set high enough to cover the quantity of desired channels and key macros.
+
+Every known key code can be used in a key macros. Refer to the [KeyEvents wiki page](KeyEvents) for all known key codes.
 
 The default time between each key code is 200ms, but can be set to any delay period with a **wait(milliseconds)** command, example: `wait(1000)` waits for 1000ms (1 second).
 
-Key Macros are particularly useful for selecting channels on the set-top box where no direct selection via a channel number is possible, such as Radio channels.
+Key macros are particularly useful for selecting channels on the set-top box where no direct selection via a channel number is possible, such as radio channels.
 
 Note that Key Macros are sent blindly, meaning that the plugin gets no feedback from the set-top box that a previous key press was processed, and receives no status from the set-top box regarding the display of any menus. Therefore, at the beginning of every Key Macro, it is useful to send a few `Escape` (Back) key presses to exit from any currently displayed menu, as well as waiting between each key command.
 
