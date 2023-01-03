@@ -54,7 +54,7 @@ When executing a key macro blindly, you need to know what state the set-top box 
 If the set-top box is turned on as the result of a key macro, the plugin will wait for the set-top box to boot up and be ready before sending the key commands. The set-top box ready state occurs when the current media state changes from STOP to PLAY, a few seconds after boot up.
 
 ### Skipping Unnecessary Keys
-After a boot up, the set-top box will always play the last used TV channel. Any Escape or wait commands at the start of the key macro (which are used to escape out of any currently displayed menu) are thus not needed, and the plugin automatically skips these keys. This improves the performance of the key macro by avoiding sending of unnecessary keys.
+After a boot up, the set-top box will always play the last used TV channel. Any Escape or TV or wait commands at the start of the key macro (which are used to escape out of any currently displayed menu or reset t TV mode) are thus not needed, and the plugin automatically skips these keys. This improves the performance of the key macro by avoiding sending of unnecessary keys.
 
 
 ## Key Macro Examples
