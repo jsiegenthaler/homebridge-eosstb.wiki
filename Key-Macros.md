@@ -12,6 +12,8 @@ Key Macros are particularly useful for selecting channels on the set-top box whe
 
 Note that Key Macros are sent blindly, meaning that the plugin gets no feedback from the set-top box that a previous key press was processed, and receives no status from the set-top box regarding the display of any menus. Therefore, at the beginning of every Key Macro, it is useful to send a few `Escape` (Back) key presses to exit from any currently displayed menu, as well as waiting between each key command.
 
+Note also that the set-top box only provides status of the current TV channel, but not the current radio channel. Any change of a radio channel by the set-top box physical remote control cannot be detected by the plugin.
+
 
 ## Waiting between Key Commands
 
