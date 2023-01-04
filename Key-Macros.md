@@ -91,7 +91,7 @@ You can access the radio channel list using the App menu:
 
 As a key macro:
 
-`TV MediaTopMenu wait(1000) ArrowRight ArrowRight Enter wait(1000) ArrowDown wait(1500) Enter wait(2000) Enter`
+`TV MediaTopMenu wait(2000) ArrowRight ArrowRight Enter wait(1000) ArrowDown wait(1500) Enter wait(2000) Enter`
 
 
 
