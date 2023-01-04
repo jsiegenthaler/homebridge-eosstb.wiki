@@ -106,6 +106,6 @@ Selecting the radio station in the first position on the 3rd row of the radio ch
 
 As a key macro:
 
-`TV MediaTopMenu wait(1000) ArrowRight ArrowRight Enter wait(3000) ArrowDown Enter wait(3000) ArrowDown wait(800) ArrowDown wait(1000) ArrowDown wait(1000) Enter`
+`TV MediaTopMenu wait(2000) ArrowRight ArrowRight Enter wait(3000) ArrowDown Enter wait(3000) ArrowDown wait(800) ArrowDown wait(1000) ArrowDown wait(1000) Enter`
 
 
