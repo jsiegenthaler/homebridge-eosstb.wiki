@@ -40,6 +40,11 @@ The set-top box current selected channel name. This is a custom characteristic, 
 IN DEVELOPMENT FOR V2.1.1
 The set-top box current playing program name. This is a custom characteristic, available from v2.1.1. In Shortcuts, it appears with the name **[Custom](#custom)**.
 
+#### Current Program End Time (Custom)
+IN DEVELOPMENT FOR V2.1.1
+The set-top box current playing program end time. Returns a UTC date value formatted as an ISO string, example: `2023-01-05T11:30:00.000Z` which means 11:30 UTC on 05 January 2023, which translates to 12:30 CET local time when the CET time zone is UTC+1. Use the *Format Date* shortcut action to change the UTC datetime to local datetime or any format of your choosing. This is a custom characteristic, available from v2.1.1. In Shortcuts, it appears with the name **[Custom](#custom)**.
+
+
 
 #### Current Media State
 The set-top box current media state, one of 0 (PLAY), 1 (PAUSE), 2 (STOP), 4 (LOADING) or 5 (INTERRUPTED). STOP is set when the set-top box power is off; PAUSE is set when the set-top box has paused a program; PLAY is when the set-top box is playing a program; LOADING is set when current program is playing at negative speeds (rewind) or positive speeds (fast-forward). See. https://developers.homebridge.io/#/characteristic/CurrentMediaState
@@ -52,6 +57,7 @@ This plugin contains the following custom characteristics:
 * **[Current Channel Id](#current-channel-id-custom)**, which contains the current channel id. From v2.1.0
 * **[Current Channel Name](#current-channel-name-custom)**, which contains the current channel name, as shown on the TV. From v2.1.0
 * **[Current Program Name](#current-program-name-custom)**, which contains the current program name, as shown on the TV. From v2.1.1
+* **[Current Program End Time](#current-program-end-time-custom)**, which contains the current program scheduled end time. From v2.1.1
 
 #### In Use
 The set-top box current usage state, one of 0 (NOT_IN_USE) or 1 (IN_USE). A set-top box is in use when it is turned on, or when it is turned off and is still recording to the local hard drive (if fitted). Intended as an indicator to show when the set-top box can be disconnected from power without interrupting hard drive recording. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/InUse
