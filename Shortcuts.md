@@ -38,11 +38,11 @@ The set-top box current selected channel name. This is a custom characteristic, 
 
 #### Current Program Name (Custom)
 IN DEVELOPMENT FOR V2.1.1
-The set-top box currently playing program name. This is a custom characteristic, available from v2.1.1. In Shortcuts, it appears with the name **[Custom](#custom)**.
+The set-top box currently playing program name, either from linear TV or from a recording. This is a custom characteristic, available from v2.1.1. In Shortcuts, it appears with the name **[Custom](#custom)**.
 
 #### Current Program End Time (Custom)
 IN DEVELOPMENT FOR V2.1.1
-The set-top box currently playing program scheduled end time. Returns a string containing a UTC date value formatted as an ISO string, example: `2023-01-05T11:30:00.000Z` which means 11:30 UTC on 05 January 2023, which translates to 12:30 CET local time when the CET time zone is UTC+1. Use the **Format Date** shortcut action to change the UTC datetime to local datetime or any format of your choosing. If no end time is known, the value defaults to `1970-01-01T00:00:00.000Z` to ensure that a valid date is always returned. This is a custom characteristic, available from v2.1.1. In Shortcuts, it appears with the name **[Custom](#custom)**.
+The set-top box currently playing program scheduled end time. Currently shows only the linear TV original scheduled end time, which means any playing recording with have end time in the past. Returns a string containing a UTC date value formatted as an ISO string, example: `2023-01-05T11:30:00.000Z` which means 11:30 UTC on 05 January 2023, which translates to 12:30 CET local time when the CET time zone is UTC+1. Use the **Format Date** shortcut action to change the UTC datetime to local datetime or any format of your choosing. If no end time is known, the value defaults to `1970-01-01T00:00:00.000Z` to ensure that a valid date is always returned. This is a custom characteristic, available from v2.1.1. In Shortcuts, it appears with the name **[Custom](#custom)**.
 
 
 
