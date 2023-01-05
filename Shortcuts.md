@@ -83,7 +83,7 @@ Menu command sent by the accessory. For control only. If Shortcuts tries to get 
 The set-top box scheduled recording mode, one of 0 (NO_PROGRAM_SCHEDULED), 1 (PROGRAM_SCHEDULED), or 2 (PROGRAM_SCHEDULED_MANUAL_MODE_). 0 when no recording is scheduled, otherwise 1 when some recording is scheduled (at any time in the future). Useful to indicate if a recording is planned. Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/ProgramMode
 
 #### Remaining Duration
-Remaining Duration returns the amount of time left in seconds for the current TV program. See https://developers.homebridge.io/#/characteristic/RemoteKey
+Remaining Duration returns the amount of time left in seconds for the current TV program, as an integer. Apple has limited this value to maximum 3600 seconds (60 minutes). Any duration greater than 3600 seconds will be shown as 3600 seconds. Added in v2.1.1. See https://developers.homebridge.io/#/characteristic/RemainingDuration
 
 #### Remote Key
 Remote control keys sent by the Apple TV Remote. For control only. If Shortcuts tries to get the state of this characteristic then the error `Operation is not supported` is displayed. See https://developers.homebridge.io/#/characteristic/RemoteKey
