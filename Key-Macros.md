@@ -4,11 +4,11 @@
 
 A Key macro is a sequence of remote control key presses that can be used to control any function of the set-top box in a similar way to controlling it with the set-top box physical remote control.
 
-Key macros are loaded as a channel in the channel list, and occupy the positions at the end of the channel list. If more key macros exist than channels, no channels will be loaded. ensure you have maxChannels set high enough to cover the quantity of desired channels and key macros.
+Key macros are loaded as a channel in the channel list, and occupy the positions at the end of the channel list. If more key macros exist than channels, no channels will be loaded. Ensure you have maxChannels set high enough to cover the quantity of desired channels and key macros.
 
 Every known key code can be used in a key macros. Refer to the [KeyEvents wiki page](KeyEvents) for all known key codes.
 
-The default time between each key code is 200ms, but can be set to any delay period with a **wait(milliseconds)** command, example: `wait(1000)` waits for 1000ms (1 second).
+The default time between each key code is 200ms, but can be set to any delay period with a **wait(milliseconds)** command, example: `wait(1000)` waits for 1000ms (1 second). Always bear in mind that key codes sent by the plugin go via the backend MQTT server, and thus always take longer to execute than key presses on the physical remote control.
 
 Key macros are particularly useful for selecting channels on the set-top box where no direct selection via a channel number is possible, such as radio channels.
 
@@ -21,7 +21,7 @@ Note also that the set-top box only provides status of the current TV channel, b
 
 When using the physical remote control and watching the menu of the set-top box, a person automatically waits until the selection function is displayed or the cursor advances before pressing the next remote control key.
 
-In a key macro, the wait between keys can be specifically instructed, and the `wait()` command is provided for this purpose. If no wait is provided, a default of 200ms is used between keys.
+In a key macro, the wait between keys can be specifically instructed, and the `wait()` command is provided for this purpose. If no wait is provided, a default of 200ms is used between keys. Remember that key macros go via the backend MQTT server and you will need to experiment with wait times until you find a reliable time.
 
 ### wait() Command
 
@@ -39,6 +39,14 @@ Syntax:
 ## Key Codes
 
 Every known key code (also known as key events) can be used. Refer to the [KeyEvents wiki page](KeyEvents) for all known key codes.
+
+## Testing of Key Macros
+Experience has shown you should test your key macros under the following situations, as the set-top box experiences different delays per mode.
+1. TV Mode: test under normal conditions where the set-top box is up and running and playing a TV channel.
+2. App Mode: test under conditions where the set-top box is up and running and playing an app. Time to exit an app can be longer than switching from a TV channel.
+3. Standby Mode: test under conditions where the box is in standby, and must switch on and boot up before it can run the key macro. It is easiest to test this with a Scene, where the set-top box is saved in the scene with power on and the desired key macro channel selected.
+4. 2nd Run: test if you can run your key macro multiple times in a row, but always be aware that the previous run must complete before the new run should be started. Observe the Homebridge logs.
+
 
 
 ## Default Start Up Mode and Channel
