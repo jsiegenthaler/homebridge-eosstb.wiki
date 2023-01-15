@@ -98,7 +98,7 @@ The set-top box current working status. ACTIVE when the set-top box is working w
 The set-top box general fault status. NO_FAULT when box is connected to the mqtt service, or GENERAL_FAULT if the backend servers are not reachable or the mqtt service has become disconnected for any reason, meaning that the box cannot be controlled. One of 0 (NO_FAULT) or 1 (GENERAL_FAULT). Note that shortcuts displays `No` for NO_FAULT (instead of 0), and `Yes` for GENERAL_FAULT (instead of 1). Added in v1.3.0. See https://developers.homebridge.io/#/characteristic/StatusFault
 
 #### Target Media State
-The set-top box target media state, one of 0 (PLAY), 1 (PAUSE) or 2 (STOP). See https://developers.homebridge.io/#/characteristic/TargetMediaState
+The set-top box target media state, one of 0 (PLAY), 1 (PAUSE) or 2 (STOP). STOP is set when the set-top box power is off; PAUSE is set when the set-top box has paused a program; PLAY is when the set-top box is playing a program. If the set-top box is fast-forwarding or rewinding, then the target media state does not change. See https://developers.homebridge.io/#/characteristic/TargetMediaState
 
 
 ## Action: Control HomeName
