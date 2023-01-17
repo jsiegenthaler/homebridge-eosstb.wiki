@@ -52,6 +52,8 @@ The list of keys below are listed in approximately the same order as the physica
 
 * **Red**, **Green**, **Yellow**, **Blue**: The four coloured buttons found on GB and IE remote controls, to access special TV functions
 
+* **Teletext**: Displays the Teletext screen on channels that support Teletext
+
 ## Unknown Keys
 If you know of the KeyEvents for these keys, please let me know:
 * VoiceControl - the remote control button to activate voice control
