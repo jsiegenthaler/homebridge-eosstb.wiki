@@ -117,8 +117,8 @@ The channel list (also known as the input list). In the channel list, the Active
 
 ## Action: Show Remote Control (part of Apple TV Remote)
 The set-top box can also be controlled by the Apple TV Remote. 
-In the Shortcuts app, search for **Apple TV Remote** action category, then select **Show Remote Control**. 
+In the Shortcuts app, search for the **Remote** action category, then select **Show Remote Control**. 
 
 Running the action **Show remote control for (Apple TV)** will open the Apple TV Remote. `Apple TV` is shown to indicate you should select an Apple TV, but you do not have to. Leave the Apple TV input empty, or pass an empty Magic Variable to open the remote control with the last used device selected.
 
-NOTE: Opening the Apple TV Remote with no Apple TV selected was working in iOS 14, but behavior has changed in iOS 15 and iOS 16. When running **Show remote control for (Apple TV)** with no Apple TV selected, an error is now displayed: `Could Not Run Show Remote Control - An unknown error occurred`
+NOTE: Opening the Apple TV Remote with no Apple TV selected works in iOS 14 and iOS 17. In iOS 15 and iOS 16 it shows `Could Not Run Show Remote Control - An unknown error occurred`. Please ensure you are using iOS 17 to use this action.
