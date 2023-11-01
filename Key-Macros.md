@@ -80,7 +80,7 @@ Notes and tips for the following examples below:
 * if you wish to save a radio station as a scene, test selecting the scene when the box is turned off, as well as turned on
 
 
-### Example 1: Selecting the Last Played Radio Station via the Guide (Set-top Box Firmware 4.45 or later)
+### Example 1: Selecting the Last Played Radio Station via the Guide (Set-Top Box Firmware 4.45 or later)
 
 The last played radio station is always the default selected radio station in the radio channel list. If you only listen to one radio station all the time, then using Last Played Radio will be enough to select it reliably.
 
