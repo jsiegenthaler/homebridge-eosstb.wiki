@@ -121,4 +121,4 @@ In the Shortcuts app, search for the **Remote** action category, then select **S
 
 Running the action **Show remote control for (Apple TV)** will open the Apple TV Remote. `Apple TV` is shown to indicate you should select an Apple TV, but you do not have to. Leave the Apple TV input empty, or pass an empty Magic Variable to open the remote control with the last used device selected.
 
-NOTE: Opening the Apple TV Remote with no Apple TV selected works in iOS 14 and iOS 17. In iOS 15 and iOS 16 it shows `Could Not Run Show Remote Control - An unknown error occurred`. Please ensure you are using iOS 17 to use this action.
+NOTE: Show Remote Control with no Apple TV selected works in iOS 14 and iOS 18. It does not work in iOS 15/16/17: when running **Show remote control for (Apple TV)** with no Apple TV selected, an error is displayed: `Could Not Run Show Remote Control - An unknown error occurred`
