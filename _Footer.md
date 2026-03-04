@@ -1,1 +1,1 @@
-[Home](Home) | [FAQ](FAQ) | [Control via App](Control-via-App) | [KeyEvents](KeyEvents) | [Key Macros](Key-Macros) | [Siri](Siri) | [Shortcuts](Shortcuts) | [Automations](Automations) | [TV Volume Control](TV-Volume-Control)
+[Home](Home) | [Automations](Automations) | [Control via App](Control-via-App) | [FAQ](FAQ) | [Key Macros](Key-Macros) | [KeyEvents](KeyEvents) | [Shortcuts](Shortcuts) | [Siri](Siri) | [TV Volume Control](TV-Volume-Control)
