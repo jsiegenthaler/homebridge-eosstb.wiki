@@ -18,9 +18,6 @@
 > * GB Great Britain: Virgin Media. The DCX960 is called the Virgin TV 360 box, introduced in August 2020. (this plugin is not for the older Virgin Media TiVo boxes)
 > * IE Ireland: Virgin Media. The DCX960 is called the Virgin TV 360 box,
 > * NL Netherlands: Ziggo. Here the DCX960 is called the Mediabox Next.
-
-> Testers Wanted:
-> * AT Austria: Magenta. The DCX960 is called the Entertain Box 4K.
 </details>
 
 <details><summary>What set-top boxes does this plugin support?</summary><br>
