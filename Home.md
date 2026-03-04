@@ -3,6 +3,9 @@ Welcome to the homebridge-eosstb wiki!
 # [FAQ](wiki/FAQ)
 Frequently asked questions. And their answers, of course.
 
+# [Control via App](wiki/Control-via-App)
+Tips on how to control the set-top box via the Home app or the Eve app.
+
 # [KeyEvents](wiki/KeyEvents)
 This section of the Wiki provides a reference for all known set-top box mqtt key events, also known as key codes.
 
