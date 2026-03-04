@@ -11,12 +11,12 @@ samsungctl is available from various sources:
 * [samsungctl from kdschlosser](https://github.com/kdschlosser/samsungctl). A fork of Ape's code with extra capabilities. No longer being maintained as of November 2025
 
 ### Installing samsungctl on a Raspberry Pi
-Since this program is not on PyPI, you need to ensure you have python3 installed, then clone the repository and install it manually:
+Since this program is not on PyPI, you need to ensure you have python3 and pip3 installed, then clone the repository and install it manually. The samsungctl from Ape works well with the Samsung UE40D5000 TV and HT-D5500 Home Theater.
 
 ```
-git clone https://github.com/kdschlosser/samsungctl.git
+git clone https://github.com/Ape/samsungctl.git
 cd samsungctl
-python3 setup.py install
+pip3 install . --break-system-packages
 ```
 Alternatively, if you just want to run it without installing:
 ```
