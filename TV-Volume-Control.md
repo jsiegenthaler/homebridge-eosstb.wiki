@@ -10,6 +10,21 @@ samsungctl is available from various sources:
 * [samsungctl from Ape](https://github.com/Ape/samsungctl). Original author. No longer being developed, archived July 2024
 * [samsungctl from kdschlosser](https://github.com/kdschlosser/samsungctl). A fork of Ape's code with extra capabilities. No longer being maintained as of November 2025
 
+### Installing samsungctl on a Raspberry Pi
+Since this program is not on PyPI, you need to ensure you have python3 installed, then clone the repository and install it manually:
+
+```
+git clone https://github.com/kdschlosser/samsungctl.git
+cd samsungctl
+python3 setup.py install
+```
+Alternatively, if you just want to run it without installing:
+```
+python3 -m samsungctl
+```
+
+
+
 ### Key Codes
 See the [Key Codes wiki page](https://github.com/jsiegenthaler/homebridge-samsungtvht/wiki/Key-Codes) for a list of common key codes for Samsung TVs.
 
