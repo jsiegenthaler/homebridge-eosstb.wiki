@@ -19,7 +19,7 @@ Visibility controls whether the channel is visible in the Apple Home App channel
 * Home app: Open the accessory settings and scroll down to the Inputs section. Tap the round tick button at the left of the desired input (channel) name. Ticked = shown, not ticked = hidden. Close setup to apply the changes.
 * Eve app: Open the accessory and locate the desired channel. The Current Visibility State shows the current state: 1 (hidden) or 0 (shown). To change the visibility, use Target Visibility State to set to 1 (hidden) or 0 (shown). In a few seconds the Current visibility State will show the value you selected.
 
-## Open the TV Settings menu
+## Open the TV Settings Menu
 Visibility controls whether the channel is visible in the Apple Home App channel selector. The visibility state is supported by the Apple Home app, but not by Eve, however Eve allows you to set the value. Changing visibility can be done in the Home app or in the Eve app.
 * Home app: Open the accessory settings and scroll down to the View TV Settings button. tap to open the set-top box menu. A key macro will attempt to navigate to the Settings page of the set-top box menu.
 * Eve app: not supported.
