@@ -16,7 +16,7 @@ Turning the set-top box on or off can be done three different ways:
 
 ## Set Visibility of a Channel
 Visibility controls whether the channel is visible in the Apple Home App channel selector. The visibility state is supported by the Apple Home app, but not by Eve, however Eve allows you to set the value. Changing visibility can be done in the Home app or in the Eve app.
-* 🏠 **Home** app: Open the accessory settings and scroll down to the Inputs section. Tap the round tick button at the left of the desired input (channel) name. Ticked = shown, not ticked = hidden. Close setup to apply the changes.
+* 🏠 **Home** app: Open the accessory settings and scroll down to the Inputs section. Tap the round tick button at the left of the desired input (channel) name. Ticked = shown, not ticked = hidden. The change occurs immediately.
 * 👩 **Eve** app: Open the accessory and locate the desired channel. The Current Visibility State shows the current state: 1 (hidden) or 0 (shown). To change the visibility, use Target Visibility State to set to 1 (hidden) or 0 (shown). In a few seconds the Current visibility State will show the value you selected.
 
 ## Open the TV Settings Menu
