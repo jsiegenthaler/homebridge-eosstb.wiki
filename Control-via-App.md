@@ -24,9 +24,17 @@ Visibility controls whether the channel is visible in the Apple Home App channel
 * 🏠 **Home** app: Open the accessory settings and scroll down to the View TV Settings button. tap to open the set-top box menu. A key macro will attempt to navigate to the Settings page of the set-top box menu.
 * 👩 **Eve** app: not supported.
 
+## Control the Volume
+The TV's audio volume can be changed with the buttons on the Apple Remote.
+* 🏠 **Home** app: No direct control. Use the Apple Remote to set Mute.
+* 👩 **Eve** app: No direct control.
+* 📱 **Apple Remote**: use the Volume Up and volume Down buttons.
+
 ## Mute the Audio
+The TV's audio can be muted and unmuted with the Mute button on the Apple Remote. On many TVs, if the TV audio is muted, changing the volume will unmute the audio.
 * 🏠 **Home** app: No direct control. Use the Apple Remote to set Mute.
 * 👩 **Eve** app: Open the room containing the set-top box. Locate the speaker 🔈 with the same name as the set-top box. Alternatively, Open the accessory and locate the SPEAKER section. Setting Speaker to OFF or ON toggles the Mute accordingly. Note: the plugin can only track the mute state set by HomeKit, which might not track the same state as the TV is you use the TV's physical remote to mute or unmute.
+* 📱 **Apple Remote**: use the Mute button.
 
 ## Set Picture Mode
 Picture Mode is designed to change the picture settings to optimise them for TV, Computer, Gaming, etc.
