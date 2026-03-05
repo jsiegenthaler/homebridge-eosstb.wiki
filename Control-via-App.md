@@ -12,7 +12,7 @@ Turning the set-top box on or off can be done three different ways:
 ## Change Channels (Active Identifier)
 * 🏠 **Home** app: Tap the right side of the Home accessory tile to opens the accessory. Then select the desired channel from the list. The command to change channel is sent shortly after the channel has been selected in the list. You do not need to close the accessory.
 * 👩 **Eve** app: Open the accessory and locate the TELEVISION section. Use the Active Identifier slider to select a channel number. Note that the Eve app does not provide for fine channel control, and allows you so select illogical channels. This is an issue that Eve needs to fix in their app.
-* Apple Remote: tap the up or down navigation buttons.
+* 📱 **Apple Remote**: tap the up or down navigation buttons.
 
 ## Set Visibility of a Channel (Target Visibility State & Current Visibility State)
 Visibility controls whether the channel is visible in the Apple Home App channel selector. The visibility state is supported by the Apple Home app, but not by Eve, however Eve allows you to set the value. Changing visibility can be done in the Home app or in the Eve app.
@@ -43,16 +43,15 @@ Closed Captions are also known as subtitles, and this function is implemented an
 The remote keys are the keys on the remote control. These are all implemented.
 * 🏠 **Home** app: No direct control capability, use the Apple Remote instead.
 * 👩 **Eve** app: Open the accessory and locate the TELELVISION section. Set the Remote Key to the key you wish to send. Note that this is not a very practical implementation in the Eve app.
-* Apple Remote: can send all displayed keys.
+* 📱 **Apple Remote**: can send all displayed keys.
 
 ## Set Target Media State
 The target media state is the intended media state, and supports Play, Pause and Stop. On a set-top box, only Play and Pause exist. Pause has the same function as Stop. These are all implemented.
 * 🏠 **Home** app: No direct control capability, use the Apple Remote instead.
 * 👩 **Eve** app: Open the accessory and locate the TELELVISION section. Set the Target Media State to one of 0 Play, 1 Pause, or 2 Stop. Note that this is not a very practical implementation in the Eve app.
-
-* Apple Remote: use the Play/Pause button to set Play or Pause directly
+* 📱 **Apple Remote**: use the Play/Pause button to set Play or Pause directly
 
 ## Remote Control
 Open the Apple Remote from the Control Center.
-All buttons will work as expected. You can customise the buttons if desired. Note: Volume and Mute controls require an extra setup. For Samsung TVs, you can use samsungctl to control Volume and Mute.
+* 📱 **Apple Remote**: All buttons will work as expected. You can customise the buttons if desired. Note: Volume and Mute controls require an extra setup. For Samsung TVs, you can use samsungctl to control Volume and Mute.
 
