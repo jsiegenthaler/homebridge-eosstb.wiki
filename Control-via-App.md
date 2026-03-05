@@ -26,13 +26,13 @@ Visibility controls whether the channel is visible in the Apple Home App channel
 
 ## Control the Volume
 The TV's audio volume can be changed with the buttons on the Apple Remote.
-* 🏠 **Home** app: No direct control. Use the Apple Remote to set Mute.
+* 🏠 **Home** app: No direct control. Use the Apple Remote to control the volume.
 * 👩 **Eve** app: No direct control.
 * 📱 **Apple Remote**: press the Volume Up and Volume Down buttons on the side of the iPhone or iPad.
 
 ## Mute the Audio
 The TV's audio can be muted and unmuted with the Mute button on the Apple Remote. On many TVs, if the TV audio is muted, changing the volume will unmute the audio.
-* 🏠 **Home** app: No direct control. Use the Apple Remote to set Mute.
+* 🏠 **Home** app: No direct control. Use the Apple Remote to mute the audio.
 * 👩 **Eve** app: Open the room containing the set-top box. Locate the speaker 🔈 with the same name as the set-top box. Alternatively, Open the accessory and locate the SPEAKER section. Setting Speaker to OFF or ON toggles the Mute accordingly. Note: the plugin can only track the mute state set by HomeKit, which might not track the same state as the TV is you use the TV's physical remote to mute or unmute.
 * 📱 **Apple Remote**: tap the Mute button.
 
