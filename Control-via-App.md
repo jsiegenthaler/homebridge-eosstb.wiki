@@ -19,6 +19,11 @@ Visibility controls whether the channel is visible in the Apple Home App channel
 * 🏠 **Home** app: Open the accessory settings and scroll down to the Inputs section. Tap the round tick button at the left of the desired input (channel) name. Ticked = shown, not ticked = hidden. The change occurs immediately.
 * 👩 **Eve** app: Open the accessory and locate the desired channel. The Current Visibility State shows the current state: 1 (hidden) or 0 (shown). To change the visibility, use Target Visibility State to set to 1 (hidden) or 0 (shown). In a few seconds the Current visibility State will show the value you selected.
 
+## Change the Set-Top Box Name
+The name of the set-top box can be customised in the Home app, and is stored in the set-top box. The plugin will enforce minimum and maximum length of the accessory name.
+* 🏠 **Home** app: Open the accessory settings and edit the accessory name. 
+* 👩 **Eve** app: Open the accessory and eedit the accessory name.
+
 ## View the TV Settings Menu
 The set-top box settings menu can be accessed directly from the accessory settings in the Home app.
 * 🏠 **Home** app: Open the accessory settings and scroll down to the View TV Settings button. Tap to execute a key macro to navigate to the Settings page of the set-top box menu.
