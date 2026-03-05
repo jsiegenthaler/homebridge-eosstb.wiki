@@ -10,7 +10,7 @@ Turning the set-top box on or off can be done three different ways:
 * Apple Remote: tap the ⌽ power button (top right). This turns the set-top box on or off directly.
 
 ## Change Channels (Active Identifier)
-* 🏠 **Home** app: Tap the right side of the Home accessory tile to opens the accessory. Then select the desired channel from the list. The command to change channel is sent shortly after the channel has been selected in the list. You do not need to close the accessory.
+* 🏠 **Home** app: Tap the right side of the Home accessory tile to opens the accessory. Then select the desired channel from the list. The command to change channel is sent shortly after the channel has been selected in the list. You do not need to close the accessory to change channel.
 * 👩 **Eve** app: Open the accessory and locate the TELEVISION section. Use the Active Identifier slider to select a channel number. Note that the Eve app does not provide for fine channel control, and allows you so select illogical channels. This is an issue that Eve needs to fix in their app.
 * 📱 **Apple Remote**: tap the up or down navigation buttons.
 
@@ -26,7 +26,7 @@ Visibility controls whether the channel is visible in the Apple Home App channel
 
 ## Mute the Audio
 * 🏠 **Home** app: No direct control. Use the Apple Remote to set Mute.
-* 👩 **Eve** app: Open the room containing the set-top box. Locate the speaker symbol with the same name as the set-top box. Setting to OFF or ON toggles the Mute accordingly. Note: the plugin can only track the mute state set by HomeKit, which might not track the same state as the TV is you use the TV's physical remote to mute or unmute.
+* 👩 **Eve** app: Open the room containing the set-top box. Locate the speaker 🔈 with the same name as the set-top box. Alternatively, Open the accessory and locate the SPEAKER section. Setting Speaker to OFF or ON toggles the Mute accordingly. Note: the plugin can only track the mute state set by HomeKit, which might not track the same state as the TV is you use the TV's physical remote to mute or unmute.
 
 ## Set Picture Mode
 Picture Mode is designed to change the picture settings to optimise them for TV, Computer, Gaming, etc.
