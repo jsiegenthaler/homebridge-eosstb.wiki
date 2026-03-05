@@ -49,7 +49,7 @@ The remote keys are the keys on the remote control. These are all implemented.
 The target media state is the intended media state, and supports Play, Pause and Stop. On a set-top box, only Play and Pause exist. Pause has the same function as Stop. These are all implemented.
 * 🏠 **Home** app: No direct control capability, use the Apple Remote instead.
 * 👩 **Eve** app: Open the accessory and locate the TELELVISION section. Set the Target Media State to one of 0 Play ▶️, 1 Pause ⏸️, or 2 Stop ⏹️. Note that this is not a very practical implementation in the Eve app.
-* 📱 **Apple Remote**: use the Play/Pause button to set Play or Pause directly
+* 📱 **Apple Remote**: use the Play/Pause ⏯️ button to set Play or Pause directly
 
 ## Remote Control
 Open the Apple Remote from the Control Center.
